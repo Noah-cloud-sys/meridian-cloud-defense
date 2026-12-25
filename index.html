@@ -742,13 +742,9 @@
           </p>
         </div>
 
-        <!--
-          INTEGRATION NOTE:
-          To wire this form to Formspree, Web3Forms, or a backend webhook:
-          1. Add action="https://formspree.io/f/YOUR_ID" method="POST"
-          2. Or replace the submit handler in the <script> below with a fetch() call.
-        -->
-        <form id="consultation-form" class="space-y-4">
+        <form id="consultation-form" action="https://formspree.io/f/mnpvlnjw" method="POST" class="space-y-4">
+          <input type="hidden" name="_subject" value="New Meridian Cloud Defense Consultation Request" />
+          <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <label for="lead-name" class="block text-xs font-semibold text-slate-300 mb-1.5">Full Name *</label>
@@ -826,9 +822,16 @@
             ></textarea>
           </div>
 
+          <p
+            id="form-error"
+            role="alert"
+            class="hidden text-xs text-rose-300 bg-rose-500/10 border border-rose-500/30 rounded-xl px-3.5 py-2.5"
+          ></p>
+
           <button
+            id="submit-btn"
             type="submit"
-            class="w-full py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-sm shadow-lg shadow-emerald-500/20 transition-colors cursor-pointer"
+            class="w-full py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-sm shadow-lg shadow-emerald-500/20 transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
           >
             Submit Readiness Review Request
           </button>
@@ -1043,9 +1046,17 @@
     const leadTierSelect = document.getElementById('lead-tier');
     const confirmationSummary = document.getElementById('confirmation-summary');
 
+    const formError = document.getElementById('form-error');
+    const submitBtn = document.getElementById('submit-btn');
+    const defaultSubmitLabel = submitBtn.textContent.trim();
+
     function openModal(preselectedTier, preselectedSeats) {
       formContainer.classList.remove('hidden');
       successContainer.classList.add('hidden');
+      formError.classList.add('hidden');
+      formError.textContent = '';
+      submitBtn.disabled = false;
+      submitBtn.textContent = defaultSubmitLabel;
 
       if (preselectedTier) {
         leadTierSelect.value = preselectedTier;
@@ -1077,18 +1088,49 @@
       if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
     });
 
-    // Handle form submission client-side
-    form.addEventListener('submit', (e) => {
+    // Submit form to Formspree via fetch
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
+      formError.classList.add('hidden');
+      formError.textContent = '';
+
       const name = document.getElementById('lead-name').value.trim();
       const company = document.getElementById('lead-company').value.trim();
       const tier = leadTierSelect.value;
 
-      confirmationSummary.textContent = `Thank you, ${name}. We've logged your readiness review request for ${company} (${tier}). A principal advisor will reach out within one business day.`;
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending Request...';
 
-      formContainer.classList.add('hidden');
-      successContainer.classList.remove('hidden');
-      form.reset();
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { Accept: 'application/json' },
+        });
+
+        if (response.ok) {
+          confirmationSummary.textContent = `Thank you, ${name}. We've received your readiness review request for ${company} (${tier}). A principal advisor will reach out within one business day.`;
+          formContainer.classList.add('hidden');
+          successContainer.classList.remove('hidden');
+          form.reset();
+        } else {
+          let message = 'Something went wrong submitting your request. Please try again in a moment.';
+          try {
+            const data = await response.json();
+            if (Array.isArray(data.errors) && data.errors.length > 0) {
+              message = data.errors.map((err) => err.message).join(' ');
+            }
+          } catch (_) {}
+          formError.textContent = message;
+          formError.classList.remove('hidden');
+        }
+      } catch (_) {
+        formError.textContent = 'Network error — please check your connection and try again.';
+        formError.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = defaultSubmitLabel;
+      }
     });
   </script>
 </body>
