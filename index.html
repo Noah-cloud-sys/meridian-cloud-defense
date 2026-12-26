@@ -66,7 +66,7 @@
         </a>
 
         <!-- Desktop Navigation Links -->
-        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300 whitespace-nowrap">
           <a href="#services" class="hover:text-emerald-400 transition-colors">Microsoft 365</a>
           <a href="#google-workspace" class="hover:text-cyan-400 transition-colors">Google Workspace</a>
           <a href="#readiness" class="hover:text-emerald-400 transition-colors">Readiness Check</a>
@@ -79,7 +79,7 @@
           <button
             type="button"
             onclick="openModal()"
-            class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-semibold text-sm shadow-lg shadow-emerald-500/20 transition-all cursor-pointer"
+            class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-semibold text-sm shadow-lg shadow-emerald-500/20 transition-all cursor-pointer whitespace-nowrap"
           >
             <span>Book a Readiness Review</span>
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
@@ -89,7 +89,7 @@
             type="button"
             id="mobile-menu-btn"
             aria-label="Toggle navigation menu"
-            class="md:hidden p-2.5 rounded-xl border border-slate-800 bg-navy-900 text-slate-300 hover:text-white hover:border-slate-700 transition-colors"
+            class="lg:hidden p-2.5 rounded-xl border border-slate-800 bg-navy-900 text-slate-300 hover:text-white hover:border-slate-700 transition-colors"
           >
             <i data-lucide="menu" class="w-5 h-5"></i>
           </button>
@@ -97,7 +97,7 @@
       </div>
 
       <!-- Mobile Dropdown Menu -->
-      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-800/80 space-y-2">
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-slate-800/80 space-y-2">
         <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-emerald-400">Microsoft 365</a>
         <a href="#google-workspace" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-cyan-400">Google Workspace</a>
         <a href="#readiness" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-emerald-400">Readiness Check</a>
@@ -117,63 +117,170 @@
 
   <main>
     <!-- =================================================================== -->
-    <!-- 2. HERO SECTION                                                     -->
+    <!-- 2. HERO SECTION (2-Column with Live Interactive 3D Graphic)         -->
     <!-- =================================================================== -->
-    <section class="relative pt-16 pb-20 sm:pt-24 sm:pb-28 border-b border-slate-800/60">
+    <section class="relative pt-12 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-800/60 overflow-hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="max-w-4xl mx-auto text-center">
-          <!-- Pill Badge -->
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-semibold tracking-wide uppercase mb-6">
-            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            Co-Managed Microsoft 365 &amp; Google Workspace Security for 10–50 Seat Teams
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Column: Positioning & CTAs -->
+          <div class="lg:col-span-6 text-center lg:text-left">
+            <!-- Pill Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-semibold tracking-wide uppercase mb-5">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              Metro Atlanta Co-Managed Cloud Security &bull; 10–50 Seats
+            </div>
+
+            <!-- Main Headline -->
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.1] mb-5">
+              Eliminate Cloud Blind Spots &amp; Pass Cyber-Insurance Renewals—<span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Without Enterprise Overhead.</span>
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
+              Meridian Cloud Defense hardens <strong class="text-white font-semibold">Microsoft 365 &amp; Google Workspace</strong>, monitors identities 24/7, and documents the exact controls underwriters demand. Flat monthly tiers starting at <strong class="text-emerald-400 font-semibold">$1,500/mo</strong> with <strong class="text-white font-semibold">$0 upfront setup fees</strong>.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-6">
+              <a
+                href="#pricing"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-sm sm:text-base shadow-xl shadow-emerald-500/20 transition-all"
+              >
+                <span>View M365 &amp; Workspace Pricing</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </a>
+              <a
+                href="#readiness"
+                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-navy-800/80 hover:bg-navy-700 text-white font-semibold text-sm sm:text-base border border-slate-700 hover:border-slate-600 transition-all"
+              >
+                <i data-lucide="sliders-horizontal" class="w-4 h-4 text-cyan-400"></i>
+                <span>Check Insurance Readiness</span>
+              </a>
+            </div>
+
+            <p class="text-xs text-slate-400 flex flex-wrap items-center justify-center lg:justify-start gap-x-4 gap-y-1">
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Zero hourly billing</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> 10-day tenant hardening</span>
+              <span class="inline-flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Co-managed with your IT/MSP</span>
+            </p>
           </div>
 
-          <!-- Main Headline -->
-          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.12] mb-6">
-            Eliminate Cloud Blind Spots &amp; Pass Cyber-Insurance Renewals—<span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Without Enterprise Overhead.</span>
-          </h1>
+          <!-- Right Column: Live Interactive 3D Operations Visualization -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-2xl bg-navy-900/90 border border-slate-700/80 shadow-2xl shadow-emerald-950/30 overflow-hidden backdrop-blur-sm">
+              <!-- Top Telemetry Bar -->
+              <div class="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-800/90 bg-navy-950/70">
+                <div class="flex items-center gap-2 text-xs font-semibold text-white">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <span id="hero-3d-title">Entra ID &amp; M365 Perimeter</span>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button
+                    type="button"
+                    id="hero-3d-simulate"
+                    class="px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 text-xs font-semibold transition-colors cursor-pointer"
+                  >
+                    Simulate Threat
+                  </button>
+                  <button
+                    type="button"
+                    id="hero-3d-pause"
+                    aria-label="Pause or play 3D animation"
+                    class="px-2 py-1 rounded-lg bg-navy-800 hover:bg-navy-700 border border-slate-700 text-slate-300 text-xs font-medium transition-colors cursor-pointer"
+                  >
+                    Pause
+                  </button>
+                </div>
+              </div>
 
-          <!-- Subheadline -->
-          <p class="text-lg sm:text-xl text-slate-300 leading-relaxed max-w-3xl mx-auto mb-10">
-            Meridian Cloud Defense hardens <strong class="text-white font-semibold">Microsoft 365 &amp; Google Workspace</strong>, monitors your tenant 24/7, and documents the exact controls underwriters demand. Built for 10–50 employee businesses with <strong class="text-white font-semibold">100% predictable monthly subscription pricing</strong> and <strong class="text-emerald-400 font-semibold">$0 upfront setup fees</strong>.
-          </p>
+              <!-- 3D Interactive Canvas -->
+              <div class="relative w-full h-[320px] sm:h-[360px] select-none">
+                <canvas
+                  id="hero-3d-canvas"
+                  class="w-full h-full block cursor-grab active:cursor-grabbing"
+                  style="touch-action: none;"
+                  aria-label="Interactive 3D visualization of Meridian Cloud Defense monitoring Microsoft 365 and Google Workspace identities"
+                ></canvas>
 
-          <!-- Primary & Secondary CTAs -->
-          <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-14">
-            <a
-              href="#readiness"
-              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-base shadow-xl shadow-emerald-500/20 transition-all"
-            >
-              <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
-              <span>Calculate Your Tier</span>
-            </a>
-            <a
-              href="#pricing"
-              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-navy-800/80 hover:bg-navy-700 text-white font-semibold text-base border border-slate-700 hover:border-slate-600 transition-all"
-            >
-              <span>View Subscription Tiers</span>
-              <i data-lucide="chevron-down" class="w-4 h-4 text-slate-400"></i>
-            </a>
+                <!-- Corner Drag Hint -->
+                <div class="pointer-events-none absolute top-3 left-3 text-[11px] font-medium text-slate-400 bg-navy-950/65 px-2 py-1 rounded-md border border-slate-800/80 backdrop-blur-sm">
+                  Drag to orbit
+                </div>
+
+                <!-- Corner Zoom Buttons (non-hijacking page scroll) -->
+                <div class="absolute top-3 right-3 flex items-center gap-1">
+                  <button
+                    type="button"
+                    id="hero-3d-zoom-in"
+                    aria-label="Zoom in 3D view"
+                    class="w-7 h-7 rounded-md bg-navy-950/75 hover:bg-navy-800 border border-slate-700/80 text-slate-300 text-sm font-bold flex items-center justify-center transition-colors cursor-pointer"
+                  >+</button>
+                  <button
+                    type="button"
+                    id="hero-3d-zoom-out"
+                    aria-label="Zoom out 3D view"
+                    class="w-7 h-7 rounded-md bg-navy-950/75 hover:bg-navy-800 border border-slate-700/80 text-slate-300 text-sm font-bold flex items-center justify-center transition-colors cursor-pointer"
+                  >&minus;</button>
+                </div>
+
+                <!-- Bottom Live Telemetry HUD -->
+                <div class="pointer-events-none absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
+                  <div class="flex items-center gap-3 bg-navy-950/70 px-2.5 py-1 rounded-md border border-slate-800/80 backdrop-blur-sm text-slate-300">
+                    <span><span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400 mr-1"></span>Verified</span>
+                    <span><span class="inline-block w-1.5 h-1.5 rounded-full bg-rose-400 mr-1"></span>Blocked Vector</span>
+                  </div>
+                  <div class="flex items-center gap-3 bg-navy-950/70 px-2.5 py-1 rounded-md border border-slate-800/80 backdrop-blur-sm">
+                    <span class="text-slate-400">Intercepted: <strong id="hero-3d-blocked" class="text-emerald-400">0</strong></span>
+                    <span class="text-slate-400">Coverage: <strong id="hero-3d-coverage" class="text-white">18 M365</strong></span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Interactive Mode Switcher -->
+              <div class="grid grid-cols-3 gap-1.5 p-2.5 border-t border-slate-800/90 bg-navy-950/75">
+                <button
+                  type="button"
+                  data-hero-mode="m365"
+                  class="hero-mode-btn px-2 py-2 rounded-lg text-xs font-semibold transition-all bg-emerald-500 text-navy-950 shadow cursor-pointer"
+                >
+                  Microsoft 365
+                </button>
+                <button
+                  type="button"
+                  data-hero-mode="gws"
+                  class="hero-mode-btn px-2 py-2 rounded-lg text-xs font-semibold transition-all text-slate-300 hover:bg-navy-800 hover:text-white cursor-pointer"
+                >
+                  Google Workspace
+                </button>
+                <button
+                  type="button"
+                  data-hero-mode="hitl"
+                  class="hero-mode-btn px-2 py-2 rounded-lg text-xs font-semibold transition-all text-slate-300 hover:bg-navy-800 hover:text-white cursor-pointer"
+                >
+                  ITDR + HITL Flow
+                </button>
+              </div>
+            </div>
           </div>
+        </div>
 
-          <!-- Trust Strip -->
-          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 pt-8 border-t border-slate-800/80">
-            <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
-              <i data-lucide="lock" class="w-4 h-4 text-emerald-400 shrink-0"></i>
-              <span class="text-xs sm:text-sm font-medium text-slate-200">Microsoft 365 Hardening</span>
-            </div>
-            <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
-              <i data-lucide="shield" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-              <span class="text-xs sm:text-sm font-medium text-slate-200">Google Workspace Security</span>
-            </div>
-            <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
-              <i data-lucide="radar" class="w-4 h-4 text-emerald-400 shrink-0"></i>
-              <span class="text-xs sm:text-sm font-medium text-slate-200">24/7 Threat Monitoring</span>
-            </div>
-            <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
-              <i data-lucide="file-check-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-              <span class="text-xs sm:text-sm font-medium text-slate-200">Cyber-Insurance Readiness</span>
-            </div>
+        <!-- Trust Strip -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-12 pt-8 border-t border-slate-800/80">
+          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
+            <i data-lucide="lock" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+            <span class="text-xs sm:text-sm font-medium text-slate-200">Microsoft 365 Hardening</span>
+          </div>
+          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
+            <i data-lucide="shield" class="w-4 h-4 text-cyan-400 shrink-0"></i>
+            <span class="text-xs sm:text-sm font-medium text-slate-200">Google Workspace Security</span>
+          </div>
+          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
+            <i data-lucide="radar" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+            <span class="text-xs sm:text-sm font-medium text-slate-200">24/7 ITDR Monitoring</span>
+          </div>
+          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
+            <i data-lucide="file-check-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
+            <span class="text-xs sm:text-sm font-medium text-slate-200">Cyber-Insurance Readiness</span>
           </div>
         </div>
       </div>
@@ -365,172 +472,21 @@
           </div>
         </div>
 
-        <!-- Google Workspace Subscription Tiers -->
-        <div id="gws-pricing" class="pt-4 scroll-mt-24">
-          <div class="text-center max-w-2xl mx-auto mb-12">
-            <p class="text-xs font-bold uppercase tracking-widest text-cyan-400 mb-2">Google Workspace Plans</p>
-            <h3 class="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
-              Predictable Monthly Google Workspace Security
-            </h3>
-            <p class="text-slate-400 text-sm sm:text-base">
-              Flat-rate tiers sized to your Google Workspace seat count—always with <strong class="text-white">$0 upfront setup fees</strong>.
-            </p>
+        <!-- Compact link to Unified Pricing (Google Workspace tab) -->
+        <div id="gws-pricing" class="mt-10 p-6 sm:p-7 rounded-2xl bg-gradient-to-r from-navy-900 via-navy-800/90 to-navy-900 border border-cyan-500/35 flex flex-col sm:flex-row sm:items-center justify-between gap-4 scroll-mt-24">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-widest text-cyan-400 mb-1">Exact Parity Pricing</p>
+            <h3 class="text-lg sm:text-xl font-bold text-white">Google Workspace plans start at $1,500/mo with $0 upfront setup fees.</h3>
+            <p class="text-xs sm:text-sm text-slate-400 mt-1">Compare Workspace Core ($1,500), Growth ($2,400), and Executive ($3,900) side-by-side with Microsoft 365 below.</p>
           </div>
-
-          <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
-            <!-- GWS Tier 1: Workspace Core -->
-            <div id="card-gws-core" class="tier-card p-8 rounded-2xl bg-navy-900/80 border border-slate-800 flex flex-col justify-between transition-all duration-300">
-              <div>
-                <div class="flex items-center justify-between mb-4">
-                  <h4 class="text-xl font-bold text-white">Workspace Core</h4>
-                  <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-800 text-slate-300">10–15 Users</span>
-                </div>
-                <div class="flex items-baseline gap-1 mb-2">
-                  <span class="text-4xl font-extrabold text-white">$1,500</span>
-                  <span class="text-sm text-slate-400">/month</span>
-                </div>
-                <p class="text-xs font-medium text-cyan-400 mb-6">$0 upfront setup fee &bull; Month-to-month or annual</p>
-
-                <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
-                    <span>Google Workspace &amp; 2SV security hardening</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
-                    <span>24/7 Admin, Login &amp; OAuth alert triage</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
-                    <span>Automated security awareness training</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
-                    <span>Monthly security audits &amp; posture reports</span>
-                  </li>
-                </ul>
-              </div>
-
-              <button
-                type="button"
-                onclick="openModal('Workspace Core (10–15 Users)', 12, 'Google Workspace')"
-                class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm border border-slate-700 transition-colors cursor-pointer"
-              >
-                Select Workspace Core
-              </button>
-            </div>
-
-            <!-- GWS Tier 2: Workspace Growth -->
-            <div id="card-gws-growth" class="tier-card relative p-8 rounded-2xl bg-gradient-to-b from-navy-800 to-navy-900 border-2 border-cyan-500/70 shadow-2xl shadow-cyan-950/40 flex flex-col justify-between transition-all duration-300">
-              <div class="absolute -top-3.5 left-1/2 -translate-x-1/2">
-                <span class="px-3.5 py-1 rounded-full bg-cyan-400 text-navy-950 text-xs font-extrabold uppercase tracking-wider shadow-lg">
-                  Most Popular
-                </span>
-              </div>
-
-              <div>
-                <div class="flex items-center justify-between mb-4 mt-1">
-                  <h4 class="text-xl font-bold text-white">Workspace Growth</h4>
-                  <span class="px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">16–30 Users</span>
-                </div>
-                <div class="flex items-baseline gap-1 mb-2">
-                  <span class="text-4xl font-extrabold text-white">$2,400</span>
-                  <span class="text-sm text-slate-400">/month</span>
-                </div>
-                <p class="text-xs font-medium text-cyan-400 mb-6">$0 upfront setup fee &bull; Co-managed IT ready</p>
-
-                <ul class="space-y-3.5 text-sm text-slate-200 mb-8">
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
-                    <span class="font-semibold text-white">Everything in Workspace Core, plus:</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
-                    <span>Secure onboarding &amp; rapid offboarding (Drive/Mail transfer)</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
-                    <span>License &amp; third-party OAuth app cleanup</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
-                    <span>Quarterly executive security reviews</span>
-                  </li>
-                </ul>
-              </div>
-
-              <button
-                type="button"
-                onclick="openModal('Workspace Growth (16–30 Users)', 22, 'Google Workspace')"
-                class="w-full py-3.5 px-4 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-navy-950 font-bold text-sm shadow-lg shadow-cyan-500/20 transition-colors cursor-pointer"
-              >
-                Select Workspace Growth
-              </button>
-            </div>
-
-            <!-- GWS Tier 3: Workspace Executive -->
-            <div id="card-gws-executive" class="tier-card p-8 rounded-2xl bg-navy-900/80 border border-slate-800 flex flex-col justify-between transition-all duration-300">
-              <div>
-                <div class="flex items-center justify-between mb-4">
-                  <h4 class="text-xl font-bold text-white">Workspace Executive</h4>
-                  <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">31–50 Users</span>
-                </div>
-                <div class="flex items-baseline gap-1 mb-2">
-                  <span class="text-4xl font-extrabold text-white">$3,600</span>
-                  <span class="text-sm text-slate-400">/month</span>
-                </div>
-                <p class="text-xs font-medium text-cyan-400 mb-6">$0 upfront setup fee &bull; Full DLP &amp; BEC defense</p>
-
-                <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span class="font-semibold text-white">Everything in Workspace Growth, plus:</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span>Dedicated Gmail wire-fraud &amp; BEC prevention controls</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span>Drive DLP governance &amp; cyber-insurance QBRs</span>
-                  </li>
-                  <li class="flex items-start gap-2.5">
-                    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                    <span>Priority underwriter questionnaire support</span>
-                  </li>
-                </ul>
-              </div>
-
-              <button
-                type="button"
-                onclick="openModal('Workspace Executive (31–50 Users)', 40, 'Google Workspace')"
-                class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm border border-slate-700 transition-colors cursor-pointer"
-              >
-                Select Workspace Executive
-              </button>
-            </div>
-          </div>
-
-          <!-- Hybrid Callout -->
-          <div class="mt-8 p-5 sm:p-6 rounded-2xl bg-navy-900/70 border border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div class="flex items-start gap-3">
-              <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500/20 to-cyan-500/20 border border-slate-700 flex items-center justify-center shrink-0 mt-0.5">
-                <i data-lucide="layers" class="w-4 h-4 text-emerald-400"></i>
-              </div>
-              <div>
-                <p class="text-sm font-semibold text-white">Running both Microsoft 365 and Google Workspace?</p>
-                <p class="text-xs text-slate-400 mt-0.5">We offer bundled hybrid coverage with unified monitoring and a single monthly invoice—ask for a custom quote during your review.</p>
-              </div>
-            </div>
-            <button
-              type="button"
-              onclick="openModal('Hybrid / Both Platforms (Custom Bundle)', 25, 'Both (Hybrid)')"
-              class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-xs border border-slate-700 transition-colors shrink-0 cursor-pointer"
-            >
-              <span>Request Hybrid Quote</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </button>
-          </div>
+          <a
+            href="#pricing"
+            onclick="setPricingView('gws')"
+            class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-navy-950 font-bold text-sm transition-colors shrink-0"
+          >
+            <span>Compare Workspace Tiers</span>
+            <i data-lucide="arrow-down" class="w-4 h-4"></i>
+          </a>
         </div>
       </div>
     </section>
@@ -734,68 +690,100 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- 5. TRANSPARENT SUBSCRIPTION PRICING                                 -->
+    <!-- 5. UNIFIED TRANSPARENT SUBSCRIPTION PRICING (M365 + WORKSPACE)      -->
     <!-- =================================================================== -->
-    <section id="pricing" class="py-20 sm:py-24">
+    <section id="pricing" class="py-20 sm:py-24 scroll-mt-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center max-w-3xl mx-auto mb-14">
-          <p class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-3">Microsoft 365 Pricing</p>
+        <div class="text-center max-w-3xl mx-auto mb-10">
+          <p class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-3">Transparent Flat-Rate Pricing</p>
           <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-4">
-            Simple Monthly Subscriptions. $0 Upfront Setup Fees.
+            Simple Monthly Subscriptions for Microsoft 365 &amp; Google Workspace
           </h2>
-          <p class="text-slate-400 text-base sm:text-lg mb-3">
-            No bloated project invoices or surprise hourly retainers. Every tier includes full tenant hardening, continuous monitoring, and predictable flat-rate billing.
+          <p class="text-slate-400 text-base sm:text-lg mb-7">
+            Zero hourly billing. <strong class="text-white">$0 upfront setup fees</strong> on a 12-month term (typical Atlanta MSP onboarding runs $1,000–$3,000). One flat parity rate card covers either platform.
           </p>
-          <a href="#gws-pricing" class="inline-flex items-center gap-1.5 text-sm font-semibold text-cyan-400 hover:text-cyan-300 transition-colors">
-            <span>On Google Workspace? View Workspace plans</span>
-            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-          </a>
+
+          <!-- Unified Pricing View Switcher -->
+          <div class="inline-flex flex-wrap justify-center p-1 rounded-xl bg-navy-900 border border-slate-800 gap-1" role="tablist" aria-label="Pricing view">
+            <button
+              type="button"
+              id="price-tab-m365"
+              role="tab"
+              aria-selected="true"
+              onclick="setPricingView('m365')"
+              class="price-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-emerald-500 text-navy-950 shadow cursor-pointer"
+            >
+              Microsoft 365
+            </button>
+            <button
+              type="button"
+              id="price-tab-gws"
+              role="tab"
+              aria-selected="false"
+              onclick="setPricingView('gws')"
+              class="price-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all text-slate-300 hover:text-white cursor-pointer"
+            >
+              Google Workspace
+            </button>
+            <button
+              type="button"
+              id="price-tab-compare"
+              role="tab"
+              aria-selected="false"
+              onclick="setPricingView('compare')"
+              class="price-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all text-slate-300 hover:text-white cursor-pointer"
+            >
+              Compare Side-by-Side
+            </button>
+          </div>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
-          <!-- Tier 1: Core Shield -->
+        <!-- M365 Pricing Panel -->
+        <div id="pricing-panel-m365" class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+          <!-- M365 Tier 1: Core Shield -->
           <div id="card-core" class="tier-card p-8 rounded-2xl bg-navy-900/80 border border-slate-800 flex flex-col justify-between transition-all duration-300">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <h3 class="text-xl font-bold text-white">Core Shield</h3>
                 <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-800 text-slate-300">10–15 Users</span>
               </div>
-              <div class="flex items-baseline gap-1 mb-2">
+              <div class="flex items-baseline gap-1.5 mb-1">
                 <span class="text-4xl font-extrabold text-white">$1,500</span>
                 <span class="text-sm text-slate-400">/month</span>
               </div>
-              <p class="text-xs font-medium text-emerald-400 mb-6">$0 upfront setup fee &bull; Month-to-month or annual</p>
+              <p class="text-xs text-slate-400 mb-1">~$100–$150/user/mo &bull; Avg 13u = $115/u</p>
+              <p class="text-xs font-medium text-emerald-400 mb-6">$0 upfront setup fee &bull; 12-mo term</p>
 
               <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
                 <li class="flex items-start gap-2.5">
                   <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                  <span>Microsoft 365 &amp; Entra ID security hardening</span>
+                  <span>Full 10-day M365 &amp; Entra ID hardening</span>
                 </li>
                 <li class="flex items-start gap-2.5">
                   <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                  <span>24/7 security monitoring &amp; alert triage</span>
+                  <span>24/7 Huntress ITDR &amp; alert triage</span>
                 </li>
                 <li class="flex items-start gap-2.5">
                   <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                  <span>Automated security awareness training</span>
+                  <span>Security Awareness Training (SAT)</span>
                 </li>
                 <li class="flex items-start gap-2.5">
                   <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                  <span>Monthly security audits &amp; posture reports</span>
+                  <span>Nightly CIPP drift audits &amp; 1-page Exec Brief</span>
                 </li>
               </ul>
             </div>
 
             <button
               type="button"
-              onclick="openModal('Core Shield (10–15 Users)', 12, 'Microsoft 365')"
+              onclick="openModal('Core Shield (10–15 Users)', 13, 'Microsoft 365')"
               class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm border border-slate-700 transition-colors cursor-pointer"
             >
               Select Core Shield
             </button>
           </div>
 
-          <!-- Tier 2: Growth Shield (Most Popular) -->
+          <!-- M365 Tier 2: Growth Shield (Most Popular) -->
           <div id="card-growth" class="tier-card relative p-8 rounded-2xl bg-gradient-to-b from-navy-800 to-navy-900 border-2 border-emerald-500/70 shadow-2xl shadow-emerald-950/50 flex flex-col justify-between transition-all duration-300">
             <div class="absolute -top-3.5 left-1/2 -translate-x-1/2">
               <span class="px-3.5 py-1 rounded-full bg-emerald-500 text-navy-950 text-xs font-extrabold uppercase tracking-wider shadow-lg">
@@ -808,10 +796,11 @@
                 <h3 class="text-xl font-bold text-white">Growth Shield</h3>
                 <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">16–30 Users</span>
               </div>
-              <div class="flex items-baseline gap-1 mb-2">
+              <div class="flex items-baseline gap-1.5 mb-1">
                 <span class="text-4xl font-extrabold text-white">$2,400</span>
                 <span class="text-sm text-slate-400">/month</span>
               </div>
+              <p class="text-xs text-slate-400 mb-1">~$80–$150/user/mo &bull; Avg 23u = $104/u</p>
               <p class="text-xs font-medium text-emerald-400 mb-6">$0 upfront setup fee &bull; Co-managed IT ready</p>
 
               <ul class="space-y-3.5 text-sm text-slate-200 mb-8">
@@ -821,40 +810,41 @@
                 </li>
                 <li class="flex items-start gap-2.5">
                   <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                  <span>Secure user onboarding &amp; rapid offboarding</span>
+                  <span>Managed onboarding &amp; offboarding (up to 5/mo)</span>
                 </li>
                 <li class="flex items-start gap-2.5">
                   <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                  <span>Microsoft 365 license optimization &amp; cleanup</span>
+                  <span>M365 license optimization &amp; waste cleanup</span>
                 </li>
                 <li class="flex items-start gap-2.5">
                   <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
-                  <span>Quarterly executive security reviews</span>
+                  <span>Quarterly review &amp; cyber-insurance renewal packet</span>
                 </li>
               </ul>
             </div>
 
             <button
               type="button"
-              onclick="openModal('Growth Shield (16–30 Users)', 22, 'Microsoft 365')"
+              onclick="openModal('Growth Shield (16–30 Users)', 23, 'Microsoft 365')"
               class="w-full py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-sm shadow-lg shadow-emerald-500/20 transition-colors cursor-pointer"
             >
               Select Growth Shield
             </button>
           </div>
 
-          <!-- Tier 3: Executive Shield -->
+          <!-- M365 Tier 3: Executive Shield (Refined to $3,900/mo) -->
           <div id="card-executive" class="tier-card p-8 rounded-2xl bg-navy-900/80 border border-slate-800 flex flex-col justify-between transition-all duration-300">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <h3 class="text-xl font-bold text-white">Executive Shield</h3>
                 <span class="px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">31–50 Users</span>
               </div>
-              <div class="flex items-baseline gap-1 mb-2">
-                <span class="text-4xl font-extrabold text-white">$3,600</span>
+              <div class="flex items-baseline gap-1.5 mb-1">
+                <span class="text-4xl font-extrabold text-white">$3,900</span>
                 <span class="text-sm text-slate-400">/month</span>
               </div>
-              <p class="text-xs font-medium text-emerald-400 mb-6">$0 upfront setup fee &bull; Full governance &amp; BEC defense</p>
+              <p class="text-xs text-slate-400 mb-1">~$78–$126/user/mo &bull; Avg 40u = $97.50/u</p>
+              <p class="text-xs font-medium text-emerald-400 mb-6">$0 upfront setup fee &bull; Full BEC &amp; QBR governance</p>
 
               <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
                 <li class="flex items-start gap-2.5">
@@ -863,15 +853,15 @@
                 </li>
                 <li class="flex items-start gap-2.5">
                   <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
-                  <span>Dedicated wire-fraud &amp; BEC prevention controls</span>
+                  <span>Executive wire-fraud &amp; impersonation controls</span>
                 </li>
                 <li class="flex items-start gap-2.5">
                   <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
-                  <span>Compliance &amp; cyber-insurance QBRs</span>
+                  <span>Priority lifecycle management (up to 10/mo)</span>
                 </li>
                 <li class="flex items-start gap-2.5">
                   <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
-                  <span>Priority underwriter questionnaire support</span>
+                  <span>Custom compliance QBR &amp; underwriter sign-off</span>
                 </li>
               </ul>
             </div>
@@ -882,6 +872,235 @@
               class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm border border-slate-700 transition-colors cursor-pointer"
             >
               Select Executive Shield
+            </button>
+          </div>
+        </div>
+
+        <!-- Google Workspace Pricing Panel -->
+        <div id="pricing-panel-gws" class="hidden grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+          <!-- GWS Tier 1: Workspace Core -->
+          <div id="card-gws-core" class="tier-card p-8 rounded-2xl bg-navy-900/80 border border-slate-800 flex flex-col justify-between transition-all duration-300">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="text-xl font-bold text-white">Workspace Core</h3>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-800 text-slate-300">10–15 Users</span>
+              </div>
+              <div class="flex items-baseline gap-1.5 mb-1">
+                <span class="text-4xl font-extrabold text-white">$1,500</span>
+                <span class="text-sm text-slate-400">/month</span>
+              </div>
+              <p class="text-xs text-slate-400 mb-1">~$100–$150/user/mo &bull; Avg 13u = $115/u</p>
+              <p class="text-xs font-medium text-cyan-400 mb-6">$0 upfront setup fee &bull; 12-mo term</p>
+
+              <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+                  <span>Google Admin &amp; phishing-resistant 2SV hardening</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+                  <span>24/7 Huntress ITDR for Workspace &amp; OAuth triage</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+                  <span>Security Awareness Training (SAT)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+                  <span>Monthly drift audits &amp; 1-page Exec Brief</span>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              onclick="openModal('Workspace Core (10–15 Users)', 13, 'Google Workspace')"
+              class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm border border-slate-700 transition-colors cursor-pointer"
+            >
+              Select Workspace Core
+            </button>
+          </div>
+
+          <!-- GWS Tier 2: Workspace Growth -->
+          <div id="card-gws-growth" class="tier-card relative p-8 rounded-2xl bg-gradient-to-b from-navy-800 to-navy-900 border-2 border-cyan-500/70 shadow-2xl shadow-cyan-950/40 flex flex-col justify-between transition-all duration-300">
+            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2">
+              <span class="px-3.5 py-1 rounded-full bg-cyan-400 text-navy-950 text-xs font-extrabold uppercase tracking-wider shadow-lg">
+                Most Popular
+              </span>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between mb-4 mt-1">
+                <h3 class="text-xl font-bold text-white">Workspace Growth</h3>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">16–30 Users</span>
+              </div>
+              <div class="flex items-baseline gap-1.5 mb-1">
+                <span class="text-4xl font-extrabold text-white">$2,400</span>
+                <span class="text-sm text-slate-400">/month</span>
+              </div>
+              <p class="text-xs text-slate-400 mb-1">~$80–$150/user/mo &bull; Avg 23u = $104/u</p>
+              <p class="text-xs font-medium text-cyan-400 mb-6">$0 upfront setup fee &bull; Co-managed IT ready</p>
+
+              <ul class="space-y-3.5 text-sm text-slate-200 mb-8">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+                  <span class="font-semibold text-white">Everything in Workspace Core, plus:</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+                  <span>Onboarding &amp; offboarding w/ Drive/Mail transfer (up to 5/mo)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+                  <span>License &amp; third-party OAuth app cleanup</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i>
+                  <span>Quarterly review &amp; cyber-insurance renewal packet</span>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              onclick="openModal('Workspace Growth (16–30 Users)', 23, 'Google Workspace')"
+              class="w-full py-3.5 px-4 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-navy-950 font-bold text-sm shadow-lg shadow-cyan-500/20 transition-colors cursor-pointer"
+            >
+              Select Workspace Growth
+            </button>
+          </div>
+
+          <!-- GWS Tier 3: Workspace Executive (Refined to $3,900/mo) -->
+          <div id="card-gws-executive" class="tier-card p-8 rounded-2xl bg-navy-900/80 border border-slate-800 flex flex-col justify-between transition-all duration-300">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <h3 class="text-xl font-bold text-white">Workspace Executive</h3>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">31–50 Users</span>
+              </div>
+              <div class="flex items-baseline gap-1.5 mb-1">
+                <span class="text-4xl font-extrabold text-white">$3,900</span>
+                <span class="text-sm text-slate-400">/month</span>
+              </div>
+              <p class="text-xs text-slate-400 mb-1">~$78–$126/user/mo &bull; Avg 40u = $97.50/u</p>
+              <p class="text-xs font-medium text-cyan-400 mb-6">$0 upfront setup fee &bull; Full DLP &amp; BEC defense</p>
+
+              <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                  <span class="font-semibold text-white">Everything in Workspace Growth, plus:</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                  <span>Gmail wire-fraud, DMARC &amp; impersonation controls</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                  <span>Drive DLP governance &amp; priority lifecycle (up to 10/mo)</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i>
+                  <span>Custom compliance QBR &amp; underwriter sign-off</span>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              type="button"
+              onclick="openModal('Workspace Executive (31–50 Users)', 40, 'Google Workspace')"
+              class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm border border-slate-700 transition-colors cursor-pointer"
+            >
+              Select Workspace Executive
+            </button>
+          </div>
+        </div>
+
+        <!-- Side-by-Side Comparison Matrix -->
+        <div id="pricing-panel-compare" class="hidden rounded-2xl bg-navy-900 border border-slate-800 overflow-x-auto shadow-xl">
+          <table class="w-full text-left text-sm min-w-[680px]">
+            <thead>
+              <tr class="border-b border-slate-800 bg-navy-950/70 text-xs uppercase tracking-wider text-slate-400">
+                <th class="py-4 px-5">Plan / Seat Band</th>
+                <th class="py-4 px-5">Monthly Rate</th>
+                <th class="py-4 px-5">Per-User Equivalent</th>
+                <th class="py-4 px-5 text-emerald-400">Microsoft 365 Focus</th>
+                <th class="py-4 px-5 text-cyan-400">Google Workspace Focus</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/80 text-slate-300">
+              <tr class="hover:bg-navy-800/40 transition-colors">
+                <td class="py-4 px-5 font-semibold text-white">Core Shield / Core<br><span class="text-xs font-normal text-slate-400">10–15 Users</span></td>
+                <td class="py-4 px-5 font-bold text-white">$1,500/mo<br><span class="text-xs font-normal text-emerald-400">$0 setup</span></td>
+                <td class="py-4 px-5">$100–$150/u<br><span class="text-xs text-slate-400">Avg 13u: $115/u</span></td>
+                <td class="py-4 px-5 text-xs">Entra ID hardening, Conditional Access, 24/7 Huntress ITDR, SAT, CIPP drift brief</td>
+                <td class="py-4 px-5 text-xs">2SV/Passkeys, OAuth app blocklist, 24/7 Huntress ITDR, SAT, monthly Workspace brief</td>
+              </tr>
+              <tr class="bg-navy-800/30 hover:bg-navy-800/50 transition-colors">
+                <td class="py-4 px-5 font-semibold text-white">Growth Shield / Growth<br><span class="text-xs font-normal text-emerald-400">16–30 Users &bull; Popular</span></td>
+                <td class="py-4 px-5 font-bold text-white">$2,400/mo<br><span class="text-xs font-normal text-emerald-400">$0 setup</span></td>
+                <td class="py-4 px-5">$80–$150/u<br><span class="text-xs text-slate-400">Avg 23u: $104/u</span></td>
+                <td class="py-4 px-5 text-xs">Core + lifecycle (up to 5/mo), M365 license optimization, quarterly insurer packet</td>
+                <td class="py-4 px-5 text-xs">Core + Drive/Mail transfer lifecycle (5/mo), OAuth cleanup, quarterly insurer packet</td>
+              </tr>
+              <tr class="hover:bg-navy-800/40 transition-colors">
+                <td class="py-4 px-5 font-semibold text-white">Executive Shield / Exec<br><span class="text-xs font-normal text-slate-400">31–50 Users</span></td>
+                <td class="py-4 px-5 font-bold text-white">$3,900/mo<br><span class="text-xs font-normal text-emerald-400">$0 setup</span></td>
+                <td class="py-4 px-5">$78–$126/u<br><span class="text-xs text-slate-400">Avg 40u: $97.50/u</span></td>
+                <td class="py-4 px-5 text-xs">Growth + wire-fraud/BEC controls, lifecycle (10/mo), custom QBR &amp; underwriter sign-off</td>
+                <td class="py-4 px-5 text-xs">Growth + Gmail BEC &amp; Drive DLP controls, lifecycle (10/mo), QBR &amp; underwriter sign-off</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="p-4 bg-navy-950/60 border-t border-slate-800 text-xs text-slate-400 flex flex-wrap items-center justify-between gap-2">
+            <span>Note: Underlying Microsoft 365 / Google Workspace SaaS licenses are billed directly by your vendor.</span>
+            <button type="button" onclick="openModal('Not sure yet', 23, 'Microsoft 365')" class="text-emerald-400 hover:text-emerald-300 font-semibold cursor-pointer">Need help sizing? Book a 20-min review &rarr;</button>
+          </div>
+        </div>
+
+        <!-- Market Benchmark, Scope Boundaries & Custom Overlays -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mt-10">
+          <!-- Benchmark Card -->
+          <div class="p-5 rounded-2xl bg-navy-900/70 border border-slate-800">
+            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">
+              <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
+              <span>2026 Metro Atlanta Benchmark</span>
+            </div>
+            <p class="text-sm font-semibold text-white mb-1">Save 40–55% vs. Full-Service MSPs</p>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Full-service Atlanta MSPs typically charge <strong class="text-slate-200">$120–$250+/user/mo</strong> plus $1k–$3k onboarding. Co-managed security runs <strong class="text-slate-200">$75–$140/user/mo</strong>—Meridian locks you cleanly in the middle at <strong class="text-emerald-400">$78–$115/user/mo</strong>.
+            </p>
+          </div>
+
+          <!-- Scope Boundary Card -->
+          <div class="p-5 rounded-2xl bg-navy-900/70 border border-slate-800">
+            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
+              <i data-lucide="shield-minus" class="w-4 h-4 text-amber-400"></i>
+              <span>Clean Co-Managed Boundaries</span>
+            </div>
+            <p class="text-sm font-semibold text-white mb-1">What’s Strictly Excluded</p>
+            <p class="text-xs text-slate-400 leading-relaxed">
+              Workstations, printers, Wi-Fi, VoIP, on-prem servers, and LOB apps (QuickBooks/ERP/EHR) stay with your existing IT/MSP. We focus 100% on cloud identity, email defense, drift protection, and cyber-insurance governance.
+            </p>
+          </div>
+
+          <!-- Hybrid & Compliance Overlay Card -->
+          <div class="p-5 rounded-2xl bg-navy-900/70 border border-cyan-500/30 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-cyan-400 mb-2">
+                <i data-lucide="layers" class="w-4 h-4"></i>
+                <span>Custom Quotes</span>
+              </div>
+              <p class="text-sm font-semibold text-white mb-1">Hybrid Tenants, 51+ Users &amp; Compliance</p>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Running both M365 &amp; Google Workspace, over 50 seats, or need <strong class="text-slate-200">HIPAA / CMMC Level 2</strong> overlays (market add-on: +$30–$90/user/mo)? We scope those transparently on a quick call.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="openModal('Hybrid / 51+ / Compliance Overlay (Custom Quote)', 35, 'Both (Hybrid)')"
+              class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-xs border border-slate-700 transition-colors cursor-pointer"
+            >
+              <span>Request Custom Scope</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
             </button>
           </div>
         </div>
@@ -1136,14 +1355,14 @@
                 <optgroup label="Microsoft 365">
                   <option value="Core Shield (10–15 Users)">Core Shield (10–15 Users — $1,500/mo)</option>
                   <option value="Growth Shield (16–30 Users)" selected>Growth Shield (16–30 Users — $2,400/mo)</option>
-                  <option value="Executive Shield (31–50 Users)">Executive Shield (31–50 Users — $3,600/mo)</option>
+                  <option value="Executive Shield (31–50 Users)">Executive Shield (31–50 Users — $3,900/mo)</option>
                 </optgroup>
                 <optgroup label="Google Workspace">
                   <option value="Workspace Core (10–15 Users)">Workspace Core (10–15 Users — $1,500/mo)</option>
                   <option value="Workspace Growth (16–30 Users)">Workspace Growth (16–30 Users — $2,400/mo)</option>
-                  <option value="Workspace Executive (31–50 Users)">Workspace Executive (31–50 Users — $3,600/mo)</option>
+                  <option value="Workspace Executive (31–50 Users)">Workspace Executive (31–50 Users — $3,900/mo)</option>
                 </optgroup>
-                <option value="Hybrid / Both Platforms (Custom Bundle)">Hybrid / Both Platforms (Custom Bundle)</option>
+                <option value="Hybrid / 51+ / Compliance Overlay (Custom Quote)">Hybrid / 51+ / HIPAA or CMMC Overlay (Custom Quote)</option>
                 <option value="Not sure yet">Not sure yet — help me assess</option>
               </select>
             </div>
@@ -1296,8 +1515,8 @@
           executive: {
             name: 'Executive Shield',
             label: 'Executive Shield (31–50 Users)',
-            price: '$3,600',
-            desc: 'Covers 31–50 users with full Growth Shield coverage plus wire-fraud & BEC controls and compliance & cyber-insurance QBRs.',
+            price: '$3,900',
+            desc: 'Covers 31–50 users with full Growth Shield coverage plus wire-fraud & BEC controls, priority lifecycle (10/mo), and compliance & cyber-insurance QBRs.',
             cardId: 'card-executive',
           },
         },
@@ -1350,8 +1569,8 @@
           executive: {
             name: 'Workspace Executive',
             label: 'Workspace Executive (31–50 Users)',
-            price: '$3,600',
-            desc: 'Covers 31–50 users with full Workspace Growth coverage plus Gmail BEC controls, Drive DLP governance, and cyber-insurance QBRs.',
+            price: '$3,900',
+            desc: 'Covers 31–50 users with full Workspace Growth coverage plus Gmail BEC controls, Drive DLP governance, priority lifecycle (10/mo), and cyber-insurance QBRs.',
             cardId: 'card-gws-executive',
           },
         },
@@ -1605,6 +1824,451 @@
         submitBtn.textContent = defaultSubmitLabel;
       }
     });
+
+    // -----------------------------------------------------------------------
+    // Unified Pricing View Switcher (M365 / Google Workspace / Side-by-Side)
+    // -----------------------------------------------------------------------
+    function setPricingView(view) {
+      const panels = {
+        m365: document.getElementById('pricing-panel-m365'),
+        gws: document.getElementById('pricing-panel-gws'),
+        compare: document.getElementById('pricing-panel-compare'),
+      };
+      const tabs = {
+        m365: document.getElementById('price-tab-m365'),
+        gws: document.getElementById('price-tab-gws'),
+        compare: document.getElementById('price-tab-compare'),
+      };
+      Object.keys(panels).forEach((k) => {
+        if (!panels[k] || !tabs[k]) return;
+        const active = k === view;
+        panels[k].classList.toggle('hidden', !active);
+        tabs[k].setAttribute('aria-selected', active ? 'true' : 'false');
+        tabs[k].classList.remove('bg-emerald-500', 'bg-cyan-400', 'text-navy-950', 'shadow', 'text-slate-300', 'hover:text-white');
+        if (active) {
+          tabs[k].classList.add(k === 'gws' ? 'bg-cyan-400' : 'bg-emerald-500', 'text-navy-950', 'shadow');
+        } else {
+          tabs[k].classList.add('text-slate-300', 'hover:text-white');
+        }
+      });
+    }
+
+    // -----------------------------------------------------------------------
+    // Interactive 3D Hero Visualization (Zero external deps — Canvas 3D)
+    // -----------------------------------------------------------------------
+    (function initHero3D() {
+      const canvas = document.getElementById('hero-3d-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const titleEl = document.getElementById('hero-3d-title');
+      const blockedEl = document.getElementById('hero-3d-blocked');
+      const coverageEl = document.getElementById('hero-3d-coverage');
+      const simBtn = document.getElementById('hero-3d-simulate');
+      const pauseBtn = document.getElementById('hero-3d-pause');
+      const zoomInBtn = document.getElementById('hero-3d-zoom-in');
+      const zoomOutBtn = document.getElementById('hero-3d-zoom-out');
+      const modeBtns = document.querySelectorAll('.hero-mode-btn');
+
+      let width = 0, height = 0, dpr = 1;
+      let heroMode = 'm365';
+      let running = true;
+      let rotY = 0.5, rotX = 0.28, zoom = 1.0, autoSpin = 0.0038;
+      let dragging = false, lastX = 0, lastY = 0;
+      let time = 0, blocked = 0;
+
+      const COLORS = {
+        m365: { primary: '#34d399', accent: '#22d3ee', bgGlow: 'rgba(16,185,129,0.16)' },
+        gws:  { primary: '#22d3ee', accent: '#34d399', bgGlow: 'rgba(6,182,212,0.16)' },
+        hitl: { primary: '#34d399', accent: '#f59e0b', bgGlow: 'rgba(245,158,11,0.13)' },
+      };
+
+      const LABELS = {
+        m365: [
+          'Entra ID','Exchange','SharePoint','Teams','OneDrive','Cond. Access',
+          'FIDO / MFA','DMARC','SPF / DKIM','OAuth Gate','Huntress ITDR','CIPP Drift',
+          'Inbox Rules','Risky Users','GDAP','Secure Score','SAT','Insurer Audit'
+        ],
+        gws: [
+          'Google Admin','Gmail','Drive DLP','Calendar','Meet','Context-Aware',
+          '2SV / Passkey','DMARC','SPF / DKIM','OAuth Allow','Huntress ITDR','Audit Logs',
+          'Mail Routing','Login Risk','Super Admin','Sharing Lock','SAT','Insurer Audit'
+        ],
+      };
+
+      const THREATS = {
+        m365: ['BEC Rule','Token Theft','Wire Spoof','Legacy Auth'],
+        gws:  ['OAuth Abuse','Drive Leak','Gmail Spoof','2SV Fatigue'],
+      };
+
+      function buildGlobeNodes(labels) {
+        const golden = Math.PI * (3 - Math.sqrt(5));
+        return labels.map((label, i) => {
+          const y = 1 - (i / (labels.length - 1)) * 2;
+          const r = Math.sqrt(1 - y * y);
+          const theta = golden * i;
+          return { x: Math.cos(theta) * r, y: y * 0.92, z: Math.sin(theta) * r, label, pulse: i * 0.7 };
+        });
+      }
+
+      let globeNodes = buildGlobeNodes(LABELS.m365);
+      let globeLinks = [];
+      function computeLinks() {
+        globeLinks = [];
+        for (let i = 0; i < globeNodes.length; i++) {
+          for (let j = i + 1; j < globeNodes.length; j++) {
+            const dx = globeNodes[i].x - globeNodes[j].x;
+            const dy = globeNodes[i].y - globeNodes[j].y;
+            const dz = globeNodes[i].z - globeNodes[j].z;
+            if (Math.sqrt(dx * dx + dy * dy + dz * dz) < 0.88) globeLinks.push([i, j]);
+          }
+        }
+      }
+      computeLinks();
+
+      const hitlNodes = [
+        { x: -1.32, y:  0.00, z:  0.00, r: 6.5, role: 'sensor', label: 'Huntress / Alert' },
+        { x: -0.66, y:  0.00, z:  0.14, r: 6.0, role: 'sensor', label: 'n8n HMAC' },
+        { x: -0.05, y: -0.56, z: -0.26, r: 4.5, role: 'read', label: 'Sign-Ins (RO)' },
+        { x: -0.05, y: -0.19, z:  0.32, r: 4.5, role: 'read', label: 'Mail Rules (RO)' },
+        { x: -0.05, y:  0.19, z: -0.32, r: 4.5, role: 'read', label: 'OAuth (RO)' },
+        { x: -0.05, y:  0.56, z:  0.26, r: 4.5, role: 'read', label: 'Risky Users (RO)' },
+        { x:  0.64, y:  0.00, z:  0.00, r: 8.5, role: 'gate', label: '1-Click HITL Gate' },
+        { x:  1.32, y: -0.28, z:  0.12, r: 5.5, role: 'action', label: 'Revoke Session' },
+        { x:  1.32, y:  0.28, z: -0.12, r: 5.5, role: 'action', label: 'PSA Audit Log' },
+      ];
+      const hitlEdges = [[0,1],[1,2],[1,3],[1,4],[1,5],[2,6],[3,6],[4,6],[5,6],[6,7],[6,8]];
+
+      let threats = [];
+      let ripples = [];
+      function spawnThreat() {
+        const a = Math.random() * Math.PI * 2;
+        const e = (Math.random() - 0.5) * 1.2;
+        const dist = 2.05;
+        const isThreat = Math.random() > 0.25;
+        const list = THREATS[heroMode === 'gws' ? 'gws' : 'm365'];
+        threats.push({
+          sx: Math.cos(a) * Math.cos(e) * dist,
+          sy: Math.sin(e) * dist * 0.82,
+          sz: Math.sin(a) * Math.cos(e) * dist,
+          t: 0,
+          speed: 0.015 + Math.random() * 0.011,
+          type: isThreat ? 'threat' : 'ok',
+          label: isThreat ? list[Math.floor(Math.random() * list.length)] : 'MFA OK',
+        });
+      }
+      for (let i = 0; i < 3; i++) spawnThreat();
+
+      function rgba(hex, alpha) {
+        const h = hex.replace('#', '');
+        const r = parseInt(h.slice(0, 2), 16), g = parseInt(h.slice(2, 4), 16), b = parseInt(h.slice(4, 6), 16);
+        return `rgba(${r},${g},${b},${alpha})`;
+      }
+
+      function resize() {
+        const rect = canvas.getBoundingClientRect();
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = Math.max(10, rect.width);
+        height = Math.max(10, rect.height);
+        canvas.width = Math.round(width * dpr);
+        canvas.height = Math.round(height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function rotate3D(x, y, z) {
+        const cy = Math.cos(rotY), sy = Math.sin(rotY);
+        const x1 = x * cy - z * sy;
+        const z1 = x * sy + z * cy;
+        const cx = Math.cos(rotX), sx = Math.sin(rotX);
+        return { x: x1, y: y * cx - z1 * sx, z: y * sx + z1 * cx };
+      }
+
+      function project(p) {
+        const fov = Math.min(width, height) * 1.25 * zoom;
+        const scale = fov / (4.1 - p.z);
+        return { x: width * 0.5 + p.x * scale, y: height * 0.5 + p.y * scale, z: p.z };
+      }
+
+      function drawBG() {
+        const pal = COLORS[heroMode];
+        ctx.fillStyle = '#070F1C';
+        ctx.fillRect(0, 0, width, height);
+        const grad = ctx.createRadialGradient(width * 0.5, height * 0.5, 10, width * 0.5, height * 0.5, Math.max(width, height) * 0.55);
+        grad.addColorStop(0, pal.bgGlow);
+        grad.addColorStop(1, 'rgba(7,15,28,0)');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, width, height);
+
+        ctx.fillStyle = 'rgba(148,163,184,0.12)';
+        const step = 28;
+        for (let gx = (width % step) / 2; gx < width; gx += step) {
+          for (let gy = (height % step) / 2; gy < height; gy += step) {
+            ctx.fillRect(gx, gy, 1.2, 1.2);
+          }
+        }
+      }
+
+      function drawGlobe() {
+        const pal = COLORS[heroMode];
+        ctx.lineWidth = 0.85;
+        for (let m = 0; m < 8; m++) {
+          const lon = (m / 8) * Math.PI;
+          ctx.beginPath();
+          for (let s = 0; s <= 40; s++) {
+            const lat = (s / 40) * Math.PI * 2;
+            const p = project(rotate3D(Math.sin(lat) * Math.cos(lon), Math.cos(lat), Math.sin(lat) * Math.sin(lon)));
+            if (s === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y);
+          }
+          ctx.strokeStyle = rgba(pal.primary, 0.18);
+          ctx.stroke();
+        }
+        for (let l = -2; l <= 2; l++) {
+          const lat = l * 0.42;
+          const rr = Math.cos(lat), yy = Math.sin(lat);
+          ctx.beginPath();
+          for (let s = 0; s <= 44; s++) {
+            const a = (s / 44) * Math.PI * 2;
+            const p = project(rotate3D(Math.cos(a) * rr, yy, Math.sin(a) * rr));
+            if (s === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y);
+          }
+          ctx.strokeStyle = rgba(pal.primary, l === 0 ? 0.38 : 0.14);
+          ctx.stroke();
+        }
+
+        // Orbiting drift-audit ring
+        ctx.beginPath();
+        for (let s = 0; s <= 64; s++) {
+          const a = (s / 64) * Math.PI * 2 + time * 0.45;
+          const p = project(rotate3D(Math.cos(a) * 1.28, Math.sin(a) * 0.28, Math.sin(a) * 1.24));
+          if (s === 0) ctx.moveTo(p.x, p.y); else ctx.lineTo(p.x, p.y);
+        }
+        ctx.strokeStyle = rgba(pal.accent, 0.55);
+        ctx.lineWidth = 1.4;
+        ctx.setLineDash([6, 6]);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        const projNodes = globeNodes.map(n => ({ n, r: rotate3D(n.x, n.y, n.z) })).map(o => ({ ...o, p: project(o.r) }));
+        ctx.lineWidth = 1;
+        for (const [i, j] of globeLinks) {
+          const a = projNodes[i], b = projNodes[j];
+          const alpha = Math.max(0.08, Math.min(0.55, ((a.r.z + b.r.z) * 0.5 + 1.1) * 0.25));
+          ctx.strokeStyle = rgba(pal.primary, alpha);
+          ctx.beginPath();
+          ctx.moveTo(a.p.x, a.p.y);
+          ctx.lineTo(b.p.x, b.p.y);
+          ctx.stroke();
+        }
+
+        for (let i = threats.length - 1; i >= 0; i--) {
+          const th = threats[i];
+          const target = th.type === 'threat' ? 1.12 : 0.98;
+          const mag = Math.sqrt(th.sx * th.sx + th.sy * th.sy + th.sz * th.sz);
+          const cd = mag + (target - mag) * th.t;
+          const td = mag + (target - mag) * Math.max(0, th.t - 0.24);
+          const head = project(rotate3D(th.sx / mag * cd, th.sy / mag * cd, th.sz / mag * cd));
+          const tail = project(rotate3D(th.sx / mag * td, th.sy / mag * td, th.sz / mag * td));
+          const col = th.type === 'threat' ? '#fb7185' : '#34d399';
+          ctx.strokeStyle = col;
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(tail.x, tail.y);
+          ctx.lineTo(head.x, head.y);
+          ctx.stroke();
+
+          ctx.fillStyle = col;
+          ctx.beginPath();
+          ctx.arc(head.x, head.y, 3.2, 0, Math.PI * 2);
+          ctx.fill();
+
+          if (th.type === 'threat' && th.t > 0.22 && th.t < 0.92) {
+            ctx.font = '11px ui-monospace, SFMono-Regular, Menlo, monospace';
+            ctx.fillStyle = '#fda4af';
+            ctx.fillText(th.label, head.x + 6, head.y - 4);
+          }
+          if (running) th.t += th.speed;
+          if (th.t >= 1) {
+            ripples.push({ x: th.sx / mag * target, y: th.sy / mag * target, z: th.sz / mag * target, life: 1.0, col });
+            if (th.type === 'threat') {
+              blocked++;
+              blockedEl.textContent = String(blocked);
+            }
+            threats.splice(i, 1);
+            if (threats.length < 4) spawnThreat();
+          }
+        }
+
+        for (let i = ripples.length - 1; i >= 0; i--) {
+          const rp = ripples[i];
+          const p = project(rotate3D(rp.x, rp.y, rp.z));
+          ctx.strokeStyle = rgba(rp.col, rp.life * 0.85);
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, (1 - rp.life) * 28 + 4, 0, Math.PI * 2);
+          ctx.stroke();
+          if (running) rp.life -= 0.032;
+          if (rp.life <= 0) ripples.splice(i, 1);
+        }
+
+        projNodes.sort((a, b) => a.r.z - b.r.z);
+        for (const o of projNodes) {
+          const front = (o.r.z + 1) * 0.5;
+          const size = 2.4 + front * 2.8;
+          ctx.fillStyle = rgba(pal.primary, 0.22 + (Math.sin(time * 2.5 + o.n.pulse) * 0.5 + 0.5) * 0.16);
+          ctx.beginPath();
+          ctx.arc(o.p.x, o.p.y, size + 3.5, 0, Math.PI * 2);
+          ctx.fill();
+
+          ctx.fillStyle = o.r.z > 0.25 ? pal.accent : pal.primary;
+          ctx.beginPath();
+          ctx.arc(o.p.x, o.p.y, size, 0, Math.PI * 2);
+          ctx.fill();
+
+          if (o.r.z > 0.36) {
+            ctx.font = '11px ui-monospace, SFMono-Regular, Menlo, monospace';
+            ctx.fillStyle = `rgba(226,232,240,${0.4 + front * 0.55})`;
+            ctx.fillText(o.n.label, o.p.x + size + 5, o.p.y + 3.5);
+          }
+        }
+      }
+
+      function drawHITL() {
+        const proj = hitlNodes.map(n => ({ n, r: rotate3D(n.x, n.y, n.z) })).map(o => ({ ...o, p: project(o.r) }));
+        for (let i = 0; i < hitlEdges.length; i++) {
+          const [aIdx, bIdx] = hitlEdges[i];
+          const a = proj[aIdx], b = proj[bIdx];
+          const isGate = aIdx === 6 || bIdx === 6;
+          ctx.strokeStyle = isGate ? 'rgba(245,158,11,0.58)' : 'rgba(52,211,153,0.35)';
+          ctx.lineWidth = isGate ? 1.6 : 1.1;
+          ctx.beginPath();
+          ctx.moveTo(a.p.x, a.p.y);
+          ctx.lineTo(b.p.x, b.p.y);
+          ctx.stroke();
+
+          const t = (time * 0.42 + i * 0.14) % 1;
+          ctx.fillStyle = aIdx === 0 ? '#fb7185' : (aIdx >= 6 ? '#34d399' : '#22d3ee');
+          ctx.beginPath();
+          ctx.arc(a.p.x + (b.p.x - a.p.x) * t, a.p.y + (b.p.y - a.p.y) * t, 2.7, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        const gateP = proj[6].p;
+        const pulse = (time * 0.7) % 1;
+        ctx.strokeStyle = `rgba(245,158,11,${(1 - pulse) * 0.65})`;
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.arc(gateP.x, gateP.y, 13 + pulse * 30, 0, Math.PI * 2);
+        ctx.stroke();
+
+        const sorted = [...proj].sort((a, b) => a.r.z - b.r.z);
+        for (const o of sorted) {
+          const col = o.n.role === 'gate' ? '#f59e0b' : (o.n.role === 'action' ? '#34d399' : (o.n.role === 'sensor' ? '#fb7185' : '#22d3ee'));
+          ctx.fillStyle = rgba(col, 0.25);
+          ctx.beginPath();
+          ctx.arc(o.p.x, o.p.y, o.n.r + 5, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = col;
+          ctx.beginPath();
+          ctx.arc(o.p.x, o.p.y, o.n.r, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.font = o.n.role === 'gate' ? '600 11px ui-monospace, SFMono-Regular, Menlo, monospace' : '11px ui-monospace, SFMono-Regular, Menlo, monospace';
+          ctx.fillStyle = '#e2e8f0';
+          if (o.n.role === 'sensor') {
+            ctx.textAlign = 'center';
+            const yOff = o.n.label.includes('n8n') ? 19 : -13;
+            ctx.fillText(o.n.label, o.p.x, o.p.y + yOff);
+            ctx.textAlign = 'left';
+          } else {
+            ctx.fillText(o.n.label, o.p.x + o.n.r + 6, o.p.y + 4);
+          }
+        }
+
+        for (let i = ripples.length - 1; i >= 0; i--) {
+          const rp = ripples[i];
+          ctx.strokeStyle = rgba('#f59e0b', rp.life);
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.arc(gateP.x, gateP.y, (1 - rp.life) * 110 + 14, 0, Math.PI * 2);
+          ctx.stroke();
+          if (running) rp.life -= 0.025;
+          if (rp.life <= 0) ripples.splice(i, 1);
+        }
+      }
+
+      function frame() {
+        if (running) {
+          time += 0.024;
+          if (!dragging) rotY += autoSpin;
+        }
+        drawBG();
+        if (heroMode === 'hitl') drawHITL();
+        else drawGlobe();
+        requestAnimationFrame(frame);
+      }
+
+      function setMode(next) {
+        heroMode = next;
+        ripples = [];
+        if (next === 'm365') {
+          globeNodes = buildGlobeNodes(LABELS.m365);
+          computeLinks();
+          titleEl.textContent = 'Entra ID & M365 Perimeter';
+          coverageEl.textContent = '18 M365';
+          autoSpin = 0.0038;
+        } else if (next === 'gws') {
+          globeNodes = buildGlobeNodes(LABELS.gws);
+          computeLinks();
+          titleEl.textContent = 'Google Workspace Perimeter';
+          coverageEl.textContent = '18 GWS';
+          autoSpin = 0.0038;
+        } else {
+          rotY = 0.2; rotX = 0.1; autoSpin = 0.0016;
+          titleEl.textContent = 'Agent 1: ITDR + 1-Click HITL';
+          coverageEl.textContent = '12 n8n Nodes';
+        }
+        modeBtns.forEach((btn) => {
+          const active = btn.dataset.heroMode === next;
+          btn.classList.remove('bg-emerald-500', 'bg-cyan-400', 'bg-amber-400', 'text-navy-950', 'shadow', 'text-slate-300', 'hover:bg-navy-800', 'hover:text-white');
+          if (active) {
+            btn.classList.add(next === 'gws' ? 'bg-cyan-400' : (next === 'hitl' ? 'bg-amber-400' : 'bg-emerald-500'), 'text-navy-950', 'shadow');
+          } else {
+            btn.classList.add('text-slate-300', 'hover:bg-navy-800', 'hover:text-white');
+          }
+        });
+      }
+
+      canvas.addEventListener('pointerdown', (e) => {
+        dragging = true; lastX = e.clientX; lastY = e.clientY;
+        canvas.setPointerCapture(e.pointerId);
+      });
+      canvas.addEventListener('pointermove', (e) => {
+        if (!dragging) return;
+        rotY += (e.clientX - lastX) * 0.009;
+        rotX = Math.max(-1.05, Math.min(1.05, rotX + (e.clientY - lastY) * 0.009));
+        lastX = e.clientX; lastY = e.clientY;
+      });
+      canvas.addEventListener('pointerup', () => { dragging = false; });
+      canvas.addEventListener('pointercancel', () => { dragging = false; });
+
+      modeBtns.forEach((btn) => btn.addEventListener('click', () => setMode(btn.dataset.heroMode)));
+      simBtn.addEventListener('click', () => {
+        if (heroMode === 'hitl') {
+          blocked++; blockedEl.textContent = String(blocked);
+          ripples.push({ x: 0, y: 0, z: 0, life: 1.0, col: '#f59e0b' });
+        } else {
+          for (let i = 0; i < 4; i++) spawnThreat();
+        }
+      });
+      pauseBtn.addEventListener('click', () => {
+        running = !running;
+        pauseBtn.textContent = running ? 'Pause' : 'Play';
+      });
+      zoomInBtn.addEventListener('click', () => { zoom = Math.min(1.45, zoom + 0.14); });
+      zoomOutBtn.addEventListener('click', () => { zoom = Math.max(0.72, zoom - 0.14); });
+
+      window.addEventListener('resize', resize);
+      resize();
+      frame();
+    })();
   </script>
 </body>
 </html>
