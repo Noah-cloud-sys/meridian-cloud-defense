@@ -14,9 +14,10 @@
     const zoomOutBtn = document.getElementById('hero-3d-zoom-out');
     const modeBtns = document.querySelectorAll('.hero-mode-btn');
 
+    const prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     let width = 0, height = 0, dpr = 1;
     let heroMode = canvas.dataset.initialMode || 'm365';
-    let running = true;
+    let running = !prefersReducedMotion;
     let rotY = 0.5, rotX = 0.28, zoom = 1.0, autoSpin = 0.0038;
     let dragging = false, lastX = 0, lastY = 0;
     let time = 0, blocked = 0;
@@ -404,6 +405,7 @@
       });
     }
     if (pauseBtn) {
+      pauseBtn.textContent = running ? 'Pause' : 'Play';
       pauseBtn.addEventListener('click', () => {
         running = !running;
         pauseBtn.textContent = running ? 'Pause' : 'Play';
