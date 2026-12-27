@@ -3,30 +3,30 @@
   const MODAL_HTML = `
   <div
     id="consultation-modal"
-    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-950/80 backdrop-blur-sm"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-900/75 backdrop-blur-sm"
     role="dialog"
     aria-modal="true"
     aria-labelledby="modal-title"
   >
-    <div class="relative w-full max-w-lg rounded-2xl bg-navy-900 border border-slate-700 shadow-2xl p-6 sm:p-8 max-h-[92vh] overflow-y-auto">
+    <div class="relative w-full max-w-lg rounded-2xl bg-white border border-slate-200 shadow-2xl p-6 sm:p-8 max-h-[92vh] overflow-y-auto text-slate-900">
       <button
         type="button"
         onclick="closeModal()"
         aria-label="Close modal"
-        class="absolute top-5 right-5 p-2 rounded-lg text-slate-400 hover:text-white hover:bg-navy-800 transition-colors cursor-pointer"
+        class="absolute top-5 right-5 p-2 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer"
       >
         <i data-lucide="x" class="w-5 h-5"></i>
       </button>
 
       <div id="modal-form-container">
         <div class="mb-6">
-          <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 mb-1">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-emerald mb-1">
             Executive Readiness Review
           </span>
-          <h3 id="modal-title" class="text-2xl font-bold text-white">
+          <h3 id="modal-title" class="text-2xl font-bold text-slate-900">
             Request Your Consultation
           </h3>
-          <p class="text-xs text-slate-400 mt-1">
+          <p class="text-xs text-slate-500 mt-1">
             No sales pressure. We’ll review your Microsoft 365 or Google Workspace posture and cyber-insurance requirements.
           </p>
         </div>
@@ -36,49 +36,49 @@
           <input type="hidden" id="lead-readiness-score" name="readiness_score" value="" />
           <input type="hidden" id="lead-priority-gaps" name="priority_gaps" value="" />
           <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
-          <div id="readiness-context-banner" class="hidden items-center gap-2 px-3 py-2 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-xs text-cyan-200">
-            <i data-lucide="clipboard-check" class="w-4 h-4 text-cyan-400 shrink-0"></i>
+          <div id="readiness-context-banner" class="hidden items-center gap-2 px-3 py-2 rounded-xl bg-blue-50 border border-blue-200 text-xs text-brand-slate font-medium">
+            <i data-lucide="clipboard-check" class="w-4 h-4 text-brand-slate shrink-0"></i>
             <span id="readiness-context-text"></span>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="lead-name" class="block text-xs font-semibold text-slate-300 mb-1.5">Full Name *</label>
+              <label for="lead-name" class="block text-xs font-semibold text-slate-700 mb-1.5">Full Name *</label>
               <input
                 id="lead-name"
                 name="name"
                 type="text"
                 required
                 placeholder="Jordan Taylor"
-                class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-emerald focus:bg-white"
               />
             </div>
             <div>
-              <label for="lead-company" class="block text-xs font-semibold text-slate-300 mb-1.5">Company Name *</label>
+              <label for="lead-company" class="block text-xs font-semibold text-slate-700 mb-1.5">Company Name *</label>
               <input
                 id="lead-company"
                 name="company"
                 type="text"
                 required
                 placeholder="Acme Logistics LLC"
-                class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-emerald focus:bg-white"
               />
             </div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label for="lead-email" class="block text-xs font-semibold text-slate-300 mb-1.5">Work Email *</label>
+              <label for="lead-email" class="block text-xs font-semibold text-slate-700 mb-1.5">Work Email *</label>
               <input
                 id="lead-email"
                 name="email"
                 type="email"
                 required
                 placeholder="jordan@company.com"
-                class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-emerald focus:bg-white"
               />
             </div>
             <div>
-              <label for="lead-seats" class="block text-xs font-semibold text-slate-300 mb-1.5">Licensed User Seats *</label>
+              <label for="lead-seats" class="block text-xs font-semibold text-slate-700 mb-1.5">Licensed User Seats *</label>
               <input
                 id="lead-seats"
                 name="seats"
@@ -87,18 +87,18 @@
                 max="500"
                 required
                 value="23"
-                class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-emerald focus:bg-white"
               />
             </div>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-12 gap-4">
             <div class="sm:col-span-4">
-              <label for="lead-platform" class="block text-xs font-semibold text-slate-300 mb-1.5">Cloud Platform</label>
+              <label for="lead-platform" class="block text-xs font-semibold text-slate-700 mb-1.5">Cloud Platform</label>
               <select
                 id="lead-platform"
                 name="platform"
-                class="w-full h-[42px] px-3 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-emerald-400"
+                class="w-full h-[42px] px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-brand-emerald focus:bg-white"
               >
                 <option value="Microsoft 365" selected>Microsoft 365</option>
                 <option value="Google Workspace">Google Workspace</option>
@@ -106,11 +106,11 @@
               </select>
             </div>
             <div class="sm:col-span-8">
-              <label for="lead-tier" class="block text-xs font-semibold text-slate-300 mb-1.5">Target Subscription Tier</label>
+              <label for="lead-tier" class="block text-xs font-semibold text-slate-700 mb-1.5">Target Subscription Tier</label>
               <select
                 id="lead-tier"
                 name="tier"
-                class="w-full h-[42px] px-3 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-emerald-400"
+                class="w-full h-[42px] px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-brand-emerald focus:bg-white"
               >
                 <optgroup label="Microsoft 365">
                   <option value="Core Shield (10–15 Users)">Core Shield — $1,500/mo (10–15u)</option>
@@ -129,26 +129,26 @@
           </div>
 
           <div>
-            <label for="lead-notes" class="block text-xs font-semibold text-slate-300 mb-1.5">Notes / Insurance Renewal Date (Optional)</label>
+            <label for="lead-notes" class="block text-xs font-semibold text-slate-700 mb-1.5">Notes / Insurance Renewal Date (Optional)</label>
             <textarea
               id="lead-notes"
               name="notes"
               rows="3"
               placeholder="e.g., Cyber-insurance renewal coming up next quarter, currently working with a local MSP..."
-              class="w-full px-3.5 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400 resize-none"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-emerald focus:bg-white resize-none"
             ></textarea>
           </div>
 
           <p
             id="form-error"
             role="alert"
-            class="hidden text-xs text-rose-300 bg-rose-500/10 border border-rose-500/30 rounded-xl px-3.5 py-2.5"
+            class="hidden text-xs text-rose-700 bg-rose-50 border border-rose-200 rounded-xl px-3.5 py-2.5"
           ></p>
 
           <button
             id="submit-btn"
             type="submit"
-            class="w-full py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-sm shadow-lg shadow-emerald-500/20 transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+            class="w-full py-3.5 px-4 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-bold text-sm shadow-sm transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
           >
             Submit Readiness Review Request
           </button>
@@ -156,17 +156,17 @@
       </div>
 
       <div id="modal-success-container" class="hidden text-center py-6">
-        <div class="w-14 h-14 rounded-2xl bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center mx-auto mb-4">
-          <i data-lucide="check-circle-2" class="w-8 h-8 text-emerald-400"></i>
+        <div class="w-14 h-14 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center mx-auto mb-4">
+          <i data-lucide="check-circle-2" class="w-8 h-8 text-brand-emerald"></i>
         </div>
-        <h3 class="text-2xl font-bold text-white mb-2">Request Received</h3>
-        <p id="confirmation-summary" class="text-sm text-slate-300 leading-relaxed mb-6">
+        <h3 class="text-2xl font-bold text-slate-900 mb-2">Request Received</h3>
+        <p id="confirmation-summary" class="text-sm text-slate-600 leading-relaxed mb-6">
           Thank you. A principal advisor from Meridian Cloud Defense will reach out within one business day to schedule your readiness review.
         </p>
         <button
           type="button"
           onclick="closeModal()"
-          class="px-6 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm border border-slate-700 transition-colors cursor-pointer"
+          class="px-6 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-900 font-semibold text-sm border border-slate-300 transition-colors cursor-pointer"
         >
           Return to Page
         </button>

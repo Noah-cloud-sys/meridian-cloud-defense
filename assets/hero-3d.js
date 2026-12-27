@@ -370,11 +370,11 @@
       }
       modeBtns.forEach((btn) => {
         const active = btn.dataset.heroMode === next;
-        btn.classList.remove('bg-emerald-500', 'bg-cyan-400', 'bg-amber-400', 'text-navy-950', 'shadow', 'text-slate-300', 'hover:bg-navy-800', 'hover:text-white');
+        btn.classList.remove('bg-emerald-500', 'bg-cyan-400', 'bg-amber-400', 'bg-brand-emerald', 'bg-brand-slate', 'bg-amber-600', 'text-navy-950', 'text-white', 'shadow', 'text-slate-300', 'hover:bg-navy-800', 'hover:bg-white/5', 'hover:text-white');
         if (active) {
-          btn.classList.add(next === 'gws' ? 'bg-cyan-400' : (next === 'hitl' ? 'bg-amber-400' : 'bg-emerald-500'), 'text-navy-950', 'shadow');
+          btn.classList.add(next === 'gws' ? 'bg-brand-slate' : (next === 'hitl' ? 'bg-amber-600' : 'bg-brand-emerald'), 'text-white', 'shadow');
         } else {
-          btn.classList.add('text-slate-300', 'hover:bg-navy-800', 'hover:text-white');
+          btn.classList.add('text-slate-300', 'hover:bg-white/5', 'hover:text-white');
         }
       });
     }

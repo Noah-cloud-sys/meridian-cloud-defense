@@ -47,20 +47,14 @@
   <script src="assets/tailwind-config.js"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
 </head>
-<body class="bg-navy-950 text-slate-200 font-sans antialiased selection:bg-emerald-500/30 selection:text-emerald-200 overflow-x-hidden min-h-screen flex flex-col">
+<body class="bg-[#f8fafc] text-slate-900 font-sans antialiased selection:bg-emerald-100 selection:text-emerald-900 overflow-x-hidden min-h-screen flex flex-col">
 
-  <!-- Background Glow -->
-  <div class="fixed inset-0 -z-10 pointer-events-none">
-    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(16,185,129,0.09),_transparent_55%)]"></div>
-    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_bottom_right,_rgba(6,182,212,0.07),_transparent_50%)]"></div>
-  </div>
-
-  <!-- Sticky Navigation Bar -->
-  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-navy-950/85 backdrop-blur-md">
+  <!-- Sticky Navigation Bar (Deep Navy) -->
+  <header class="sticky top-0 z-40 border-b border-[#1e2f4a] bg-navy-900/95 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between py-3.5">
         <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500/20 to-cyan-500/20 border border-emerald-500/40 flex items-center justify-center shadow-lg shadow-emerald-950/40 group-hover:border-emerald-400 transition-colors">
+          <div class="w-9 h-9 rounded-xl bg-emerald-500/15 border border-emerald-400/40 flex items-center justify-center group-hover:border-emerald-300 transition-colors">
             <i data-lucide="shield-check" class="w-5 h-5 text-emerald-400"></i>
           </div>
           <div class="flex flex-col">
@@ -70,31 +64,31 @@
         </a>
 
         <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300 whitespace-nowrap" aria-label="Primary navigation">
-          <a href="microsoft-365.html" class="hover:text-emerald-400 transition-colors">Microsoft 365</a>
-          <a href="google-workspace.html" class="hover:text-cyan-400 transition-colors">Google Workspace</a>
-          <a href="readiness.html" class="hover:text-emerald-400 transition-colors">Readiness Check</a>
-          <a href="pricing.html" class="hover:text-emerald-400 transition-colors">Pricing</a>
-          <a href="faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a>
+          <a href="microsoft-365.html" class="hover:text-white transition-colors">Microsoft 365</a>
+          <a href="google-workspace.html" class="hover:text-white transition-colors">Google Workspace</a>
+          <a href="readiness.html" class="hover:text-white transition-colors">Readiness Check</a>
+          <a href="pricing.html" class="hover:text-white transition-colors">Pricing</a>
+          <a href="faq.html" class="hover:text-white transition-colors">FAQ</a>
         </nav>
 
         <div class="flex items-center gap-3">
-          <button type="button" onclick="openModal()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-semibold text-sm shadow-lg shadow-emerald-500/20 transition-all cursor-pointer whitespace-nowrap">
+          <button type="button" onclick="openModal()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-semibold text-sm shadow-sm transition-all cursor-pointer whitespace-nowrap">
             <span>Book a Readiness Review</span>
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </button>
-          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" class="lg:hidden p-2.5 rounded-xl border border-slate-800 bg-navy-900 text-slate-300 hover:text-white hover:border-slate-700 transition-colors">
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" class="lg:hidden p-2.5 rounded-xl border border-slate-700 bg-navy-800 text-slate-300 hover:text-white transition-colors">
             <i data-lucide="menu" class="w-5 h-5"></i>
           </button>
         </div>
       </div>
 
-      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-slate-800/80 space-y-2">
-        <a href="microsoft-365.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-emerald-400">Microsoft 365</a>
-        <a href="google-workspace.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-cyan-400">Google Workspace</a>
-        <a href="readiness.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-emerald-400">Readiness Check</a>
-        <a href="pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-emerald-400">Pricing</a>
-        <a href="faq.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-emerald-400">FAQ</a>
-        <button type="button" onclick="openModal()" class="w-full mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-semibold text-sm transition-colors">
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-[#1e2f4a] space-y-2">
+        <a href="microsoft-365.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Microsoft 365</a>
+        <a href="google-workspace.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Google Workspace</a>
+        <a href="readiness.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Readiness Check</a>
+        <a href="pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Pricing</a>
+        <a href="faq.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">FAQ</a>
+        <button type="button" onclick="openModal()" class="w-full mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-semibold text-sm transition-colors">
           <span>Book a Readiness Review</span>
           <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </button>
@@ -103,32 +97,32 @@
   </header>
 
   <main class="flex-1">
-    <!-- 2-Column Interactive 3D Hero -->
-    <section class="relative pt-12 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-800/60 overflow-hidden">
+    <!-- 2-Column Interactive 3D Hero (Deep Navy Authority) -->
+    <section class="relative bg-navy-900 text-white pt-12 pb-16 sm:pt-16 sm:pb-20 overflow-hidden" style="background-image: radial-gradient(ellipse at top right, rgba(16,185,129,0.11), transparent 55%);">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <div class="lg:col-span-6 text-center lg:text-left">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-semibold tracking-wide uppercase mb-5">
-              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-emerald-200 text-xs font-semibold tracking-wide uppercase mb-5">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
               Metro Atlanta Co-Managed Cloud Security &bull; 10–50 Seats
             </div>
             <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.1] mb-5">
-              Eliminate Cloud Blind Spots &amp; Be Ready for Cyber-Insurance Renewals—<span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-cyan-400">Without Enterprise Overhead.</span>
+              Eliminate Cloud Blind Spots &amp; Be Ready for Cyber-Insurance Renewals—<span class="text-emerald-300">Without Enterprise Overhead.</span>
             </h1>
             <p class="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-8">
-              Meridian Cloud Defense hardens <strong class="text-white font-semibold">Microsoft 365 &amp; Google Workspace</strong>, monitors identities 24/7, and documents the exact controls underwriters demand. Flat monthly tiers starting at <strong class="text-emerald-400 font-semibold">$1,500/mo</strong> with <strong class="text-white font-semibold">$0 upfront setup fees</strong>.
+              Meridian Cloud Defense hardens <strong class="text-white font-semibold">Microsoft 365 &amp; Google Workspace</strong>, monitors identities 24/7, and documents the exact controls underwriters demand. Flat monthly tiers starting at <strong class="text-emerald-300 font-semibold">$1,500/mo</strong> with <strong class="text-white font-semibold">$0 upfront setup fees</strong>.
             </p>
             <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 mb-6">
-              <a href="pricing.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-sm sm:text-base shadow-xl shadow-emerald-500/20 transition-all">
+              <a href="pricing.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-bold text-sm sm:text-base shadow-md transition-all">
                 <span>View M365 &amp; Workspace Pricing</span>
                 <i data-lucide="arrow-right" class="w-4 h-4"></i>
               </a>
-              <a href="readiness.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-navy-800/80 hover:bg-navy-700 text-white font-semibold text-sm sm:text-base border border-slate-700 hover:border-slate-600 transition-all">
-                <i data-lucide="sliders-horizontal" class="w-4 h-4 text-cyan-400"></i>
+              <a href="readiness.html" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-sm sm:text-base border border-white/20 transition-all">
+                <i data-lucide="sliders-horizontal" class="w-4 h-4 text-sky-300"></i>
                 <span>Check Insurance Readiness</span>
               </a>
             </div>
-            <p class="text-xs text-slate-400 flex flex-wrap items-center justify-center lg:justify-start gap-x-4 gap-y-1">
+            <p class="text-xs text-slate-300 flex flex-wrap items-center justify-center lg:justify-start gap-x-4 gap-y-1">
               <span class="inline-flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Zero hourly billing</span>
               <span class="inline-flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> 30-day phased hardening</span>
               <span class="inline-flex items-center gap-1.5"><i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Co-managed with your IT/MSP</span>
@@ -136,140 +130,140 @@
           </div>
 
           <div class="lg:col-span-6">
-            <div class="relative rounded-2xl bg-navy-900/90 border border-slate-700/80 shadow-2xl shadow-emerald-950/30 overflow-hidden backdrop-blur-sm">
-              <div class="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-slate-800/90 bg-navy-950/70">
+            <div class="relative rounded-2xl bg-[#091220] border border-[#243652] shadow-2xl overflow-hidden">
+              <div class="flex flex-wrap items-center justify-between gap-2 px-4 py-3 border-b border-[#1b2b44] bg-navy-950/90">
                 <div class="flex items-center gap-2 text-xs font-semibold text-white">
-                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
                   <span id="hero-3d-title">Entra ID &amp; M365 Perimeter</span>
                 </div>
                 <div class="flex items-center gap-2">
-                  <button type="button" id="hero-3d-simulate" class="px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/40 text-emerald-300 text-xs font-semibold transition-colors cursor-pointer">Simulate Threat</button>
+                  <button type="button" id="hero-3d-simulate" class="px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-400/35 text-emerald-200 text-xs font-semibold transition-colors cursor-pointer">Simulate Threat</button>
                   <button type="button" id="hero-3d-pause" aria-label="Pause or play 3D animation" class="px-2 py-1 rounded-lg bg-navy-800 hover:bg-navy-700 border border-slate-700 text-slate-300 text-xs font-medium transition-colors cursor-pointer">Pause</button>
                 </div>
               </div>
               <div class="relative w-full h-[320px] sm:h-[360px] select-none">
                 <canvas id="hero-3d-canvas" data-initial-mode="m365" class="w-full h-full block cursor-grab active:cursor-grabbing" style="touch-action: none;" aria-label="Interactive 3D visualization of Meridian Cloud Defense"></canvas>
-                <div class="pointer-events-none absolute top-3 left-3 text-[11px] font-medium text-slate-400 bg-navy-950/65 px-2 py-1 rounded-md border border-slate-800/80 backdrop-blur-sm">Drag to orbit</div>
+                <div class="pointer-events-none absolute top-3 left-3 text-[11px] font-medium text-slate-300 bg-navy-900/75 px-2 py-1 rounded-md border border-slate-700/80 backdrop-blur-sm">Drag to orbit</div>
                 <div class="absolute top-3 right-3 flex items-center gap-1">
-                  <button type="button" id="hero-3d-zoom-in" aria-label="Zoom in 3D view" class="w-7 h-7 rounded-md bg-navy-950/75 hover:bg-navy-800 border border-slate-700/80 text-slate-300 text-sm font-bold flex items-center justify-center transition-colors cursor-pointer">+</button>
-                  <button type="button" id="hero-3d-zoom-out" aria-label="Zoom out 3D view" class="w-7 h-7 rounded-md bg-navy-950/75 hover:bg-navy-800 border border-slate-700/80 text-slate-300 text-sm font-bold flex items-center justify-center transition-colors cursor-pointer">&minus;</button>
+                  <button type="button" id="hero-3d-zoom-in" aria-label="Zoom in 3D view" class="w-7 h-7 rounded-md bg-navy-900/80 hover:bg-navy-800 border border-slate-700/80 text-slate-200 text-sm font-bold flex items-center justify-center transition-colors cursor-pointer">+</button>
+                  <button type="button" id="hero-3d-zoom-out" aria-label="Zoom out 3D view" class="w-7 h-7 rounded-md bg-navy-900/80 hover:bg-navy-800 border border-slate-700/80 text-slate-200 text-sm font-bold flex items-center justify-center transition-colors cursor-pointer">&minus;</button>
                 </div>
                 <div class="pointer-events-none absolute bottom-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono">
-                  <div class="flex items-center gap-3 bg-navy-950/70 px-2.5 py-1 rounded-md border border-slate-800/80 backdrop-blur-sm text-slate-300">
+                  <div class="flex items-center gap-3 bg-navy-900/80 px-2.5 py-1 rounded-md border border-slate-700/80 backdrop-blur-sm text-slate-200">
                     <span><span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-400 mr-1"></span>Verified</span>
                     <span><span class="inline-block w-1.5 h-1.5 rounded-full bg-rose-400 mr-1"></span>Blocked Vector</span>
                   </div>
-                  <div class="flex items-center gap-3 bg-navy-950/70 px-2.5 py-1 rounded-md border border-slate-800/80 backdrop-blur-sm">
-                    <span class="text-slate-400">Intercepted: <strong id="hero-3d-blocked" class="text-emerald-400">0</strong></span>
-                    <span class="text-slate-400">Coverage: <strong id="hero-3d-coverage" class="text-white">18 M365</strong></span>
+                  <div class="flex items-center gap-3 bg-navy-900/80 px-2.5 py-1 rounded-md border border-slate-700/80 backdrop-blur-sm">
+                    <span class="text-slate-300">Intercepted: <strong id="hero-3d-blocked" class="text-emerald-300">0</strong></span>
+                    <span class="text-slate-300">Coverage: <strong id="hero-3d-coverage" class="text-white">18 M365</strong></span>
                   </div>
                 </div>
               </div>
-              <div class="grid grid-cols-3 gap-1.5 p-2.5 border-t border-slate-800/90 bg-navy-950/75">
-                <button type="button" data-hero-mode="m365" class="hero-mode-btn px-2 py-2 rounded-lg text-xs font-semibold transition-all bg-emerald-500 text-navy-950 shadow cursor-pointer">Microsoft 365</button>
-                <button type="button" data-hero-mode="gws" class="hero-mode-btn px-2 py-2 rounded-lg text-xs font-semibold transition-all text-slate-300 hover:bg-navy-800 hover:text-white cursor-pointer">Google Workspace</button>
-                <button type="button" data-hero-mode="hitl" class="hero-mode-btn px-2 py-2 rounded-lg text-xs font-semibold transition-all text-slate-300 hover:bg-navy-800 hover:text-white cursor-pointer">ITDR + HITL Flow</button>
+              <div class="grid grid-cols-3 gap-1.5 p-2.5 border-t border-[#1b2b44] bg-navy-950/90">
+                <button type="button" data-hero-mode="m365" class="hero-mode-btn px-2 py-2 rounded-lg text-xs font-semibold transition-all bg-brand-emerald text-white shadow cursor-pointer">Microsoft 365</button>
+                <button type="button" data-hero-mode="gws" class="hero-mode-btn px-2 py-2 rounded-lg text-xs font-semibold transition-all text-slate-300 hover:bg-white/5 hover:text-white cursor-pointer">Google Workspace</button>
+                <button type="button" data-hero-mode="hitl" class="hero-mode-btn px-2 py-2 rounded-lg text-xs font-semibold transition-all text-slate-300 hover:bg-white/5 hover:text-white cursor-pointer">ITDR + HITL Flow</button>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-12 pt-8 border-t border-slate-800/80">
-          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 mt-12 pt-8 border-t border-white/10">
+          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-white/5 border border-white/10">
             <i data-lucide="lock" class="w-4 h-4 text-emerald-400 shrink-0"></i>
-            <span class="text-xs sm:text-sm font-medium text-slate-200">Microsoft 365 Hardening</span>
+            <span class="text-xs sm:text-sm font-medium text-slate-100">Microsoft 365 Hardening</span>
           </div>
-          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
-            <i data-lucide="shield" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-            <span class="text-xs sm:text-sm font-medium text-slate-200">Google Workspace Security</span>
+          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-white/5 border border-white/10">
+            <i data-lucide="shield" class="w-4 h-4 text-sky-300 shrink-0"></i>
+            <span class="text-xs sm:text-sm font-medium text-slate-100">Google Workspace Security</span>
           </div>
-          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
+          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-white/5 border border-white/10">
             <i data-lucide="radar" class="w-4 h-4 text-emerald-400 shrink-0"></i>
-            <span class="text-xs sm:text-sm font-medium text-slate-200">24/7 ITDR Monitoring</span>
+            <span class="text-xs sm:text-sm font-medium text-slate-100">24/7 ITDR Monitoring</span>
           </div>
-          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-navy-900/70 border border-slate-800/80">
-            <i data-lucide="file-check-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-            <span class="text-xs sm:text-sm font-medium text-slate-200">Cyber-Insurance Readiness</span>
+          <div class="flex items-center justify-center gap-2.5 px-4 py-3 rounded-xl bg-white/5 border border-white/10">
+            <i data-lucide="file-check-2" class="w-4 h-4 text-sky-300 shrink-0"></i>
+            <span class="text-xs sm:text-sm font-medium text-slate-100">Cyber-Insurance Readiness</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Explore Dedicated Pages -->
-    <section class="py-16 sm:py-20">
+    <!-- Explore Dedicated Pages (Crisp Light Body) -->
+    <section class="bg-[#f8fafc] py-16 sm:py-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-2xl mb-10">
-          <p class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-2">Explore Meridian</p>
-          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">
+          <p class="text-xs font-bold uppercase tracking-widest text-brand-emerald mb-2">Explore Meridian</p>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
             Focused Cloud Defense, Organized Clearly
           </h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <a href="microsoft-365.html" class="group p-6 rounded-2xl bg-navy-900/80 border border-slate-800 hover:border-emerald-500/50 transition-all flex flex-col justify-between">
+          <a href="microsoft-365.html" class="group p-6 rounded-2xl bg-white border border-slate-200 hover:border-brand-emerald hover:shadow-md transition-all flex flex-col justify-between shadow-sm">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center mb-4">
-                <i data-lucide="shield-alert" class="w-5 h-5 text-emerald-400"></i>
+              <div class="w-11 h-11 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center mb-4">
+                <i data-lucide="shield-alert" class="w-5 h-5 text-brand-emerald"></i>
               </div>
-              <h3 class="text-lg font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors">Microsoft 365 Security</h3>
-              <p class="text-sm text-slate-400 leading-relaxed">Entra ID hardening, Conditional Access, 24/7 Huntress ITDR, CIPP drift monitoring, and 1-click HITL remediation.</p>
+              <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-emerald transition-colors">Microsoft 365 Security</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Entra ID hardening, Conditional Access, 24/7 Huntress ITDR, CIPP drift monitoring, and 1-click HITL remediation.</p>
             </div>
-            <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400">Explore Microsoft 365 <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-brand-emerald">Explore Microsoft 365 <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
           </a>
 
-          <a href="google-workspace.html" class="group p-6 rounded-2xl bg-navy-900/80 border border-slate-800 hover:border-cyan-500/50 transition-all flex flex-col justify-between">
+          <a href="google-workspace.html" class="group p-6 rounded-2xl bg-white border border-slate-200 hover:border-brand-slate hover:shadow-md transition-all flex flex-col justify-between shadow-sm">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center mb-4">
-                <i data-lucide="globe" class="w-5 h-5 text-cyan-400"></i>
+              <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center mb-4">
+                <i data-lucide="globe" class="w-5 h-5 text-brand-slate"></i>
               </div>
-              <h3 class="text-lg font-bold text-white mb-2 group-hover:text-cyan-300 transition-colors">Google Workspace Security</h3>
-              <p class="text-sm text-slate-400 leading-relaxed">Phishing-resistant 2SV, OAuth app blocklisting, Gmail DMARC/BEC defense, and Drive DLP sharing controls.</p>
+              <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-slate transition-colors">Google Workspace Security</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Phishing-resistant 2SV, OAuth app blocklisting, Gmail DMARC/BEC defense, and Drive DLP sharing controls.</p>
             </div>
-            <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-400">Explore Google Workspace <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-brand-slate">Explore Google Workspace <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
           </a>
 
-          <a href="readiness.html" class="group p-6 rounded-2xl bg-navy-900/80 border border-slate-800 hover:border-emerald-500/50 transition-all flex flex-col justify-between">
+          <a href="readiness.html" class="group p-6 rounded-2xl bg-white border border-slate-200 hover:border-brand-emerald hover:shadow-md transition-all flex flex-col justify-between shadow-sm">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center mb-4">
-                <i data-lucide="sliders-horizontal" class="w-5 h-5 text-emerald-400"></i>
+              <div class="w-11 h-11 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center mb-4">
+                <i data-lucide="sliders-horizontal" class="w-5 h-5 text-brand-emerald"></i>
               </div>
-              <h3 class="text-lg font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors">Readiness Check</h3>
-              <p class="text-sm text-slate-400 leading-relaxed">Score your current MFA, audit log, admin separation, and BEC posture—and match your exact monthly tier in 60 seconds.</p>
+              <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-emerald transition-colors">Readiness Check</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Score your current MFA, audit log, admin separation, and BEC posture—and match your exact monthly tier in 60 seconds.</p>
             </div>
-            <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400">Launch Estimator <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-brand-emerald">Launch Estimator <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
           </a>
 
-          <a href="pricing.html" class="group p-6 rounded-2xl bg-navy-900/80 border border-slate-800 hover:border-cyan-500/50 transition-all flex flex-col justify-between">
+          <a href="pricing.html" class="group p-6 rounded-2xl bg-white border border-slate-200 hover:border-brand-slate hover:shadow-md transition-all flex flex-col justify-between shadow-sm">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center mb-4">
-                <i data-lucide="credit-card" class="w-5 h-5 text-cyan-400"></i>
+              <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center mb-4">
+                <i data-lucide="credit-card" class="w-5 h-5 text-brand-slate"></i>
               </div>
-              <h3 class="text-lg font-bold text-white mb-2 group-hover:text-cyan-300 transition-colors">Transparent Pricing</h3>
-              <p class="text-sm text-slate-400 leading-relaxed">Flat parity tiers ($1,500 / $2,400 / $3,900/mo) with $0 setup fees, Metro Atlanta benchmarks, and side-by-side comparison.</p>
+              <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-slate transition-colors">Transparent Pricing</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">Flat parity tiers ($1,500 / $2,400 / $3,900/mo) with $0 setup fees, Metro Atlanta benchmarks, and side-by-side comparison.</p>
             </div>
-            <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-cyan-400">Compare Plans <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-brand-slate">Compare Plans <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
           </a>
 
-          <a href="faq.html" class="group p-6 rounded-2xl bg-navy-900/80 border border-slate-800 hover:border-emerald-500/50 transition-all flex flex-col justify-between">
+          <a href="faq.html" class="group p-6 rounded-2xl bg-white border border-slate-200 hover:border-brand-emerald hover:shadow-md transition-all flex flex-col justify-between shadow-sm">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center mb-4">
-                <i data-lucide="help-circle" class="w-5 h-5 text-emerald-400"></i>
+              <div class="w-11 h-11 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center mb-4">
+                <i data-lucide="help-circle" class="w-5 h-5 text-brand-emerald"></i>
               </div>
-              <h3 class="text-lg font-bold text-white mb-2 group-hover:text-emerald-300 transition-colors">FAQ &amp; Onboarding</h3>
-              <p class="text-sm text-slate-400 leading-relaxed">How we work alongside your existing MSP, why setup is $0, cyber-insurance carrier mapping, and 30-day rollout plan.</p>
+              <h3 class="text-lg font-bold text-slate-900 mb-2 group-hover:text-brand-emerald transition-colors">FAQ &amp; Onboarding</h3>
+              <p class="text-sm text-slate-600 leading-relaxed">How we work alongside your existing MSP, why setup is $0, cyber-insurance carrier mapping, and 30-day rollout plan.</p>
             </div>
-            <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-400">Read Answers <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold text-brand-emerald">Read Answers <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i></span>
           </a>
 
-          <div class="p-6 rounded-2xl bg-gradient-to-br from-navy-800 to-navy-900 border border-emerald-500/30 flex flex-col justify-between">
+          <div class="p-6 rounded-2xl bg-navy-900 text-white shadow-sm flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center mb-4">
-                <i data-lucide="calendar-check" class="w-5 h-5 text-emerald-400"></i>
+              <div class="w-11 h-11 rounded-xl bg-emerald-500/15 border border-emerald-400/35 flex items-center justify-center mb-4">
+                <i data-lucide="calendar-check" class="w-5 h-5 text-emerald-300"></i>
               </div>
               <h3 class="text-lg font-bold text-white mb-2">Ready to Talk?</h3>
               <p class="text-sm text-slate-300 leading-relaxed">Book a 20-minute executive readiness review—no pressure, just clear posture gaps and your exact flat monthly tier.</p>
             </div>
-            <button type="button" onclick="openModal()" class="mt-5 w-full py-2.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-xs transition-colors cursor-pointer">
+            <button type="button" onclick="openModal()" class="mt-5 w-full py-2.5 px-4 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-bold text-xs transition-colors cursor-pointer">
               Book a Readiness Review
             </button>
           </div>
@@ -277,28 +271,28 @@
       </div>
     </section>
 
-    <!-- Local Principal Advisor Trust Block -->
-    <section class="py-12 sm:py-16 border-t border-slate-800/70 bg-navy-900/30">
+    <!-- Local Principal Advisor Trust Block (Light Slate Band) -->
+    <section class="py-12 sm:py-16 border-t border-slate-200 bg-[#f1f5f9]">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="rounded-2xl bg-navy-900/90 border border-slate-800 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+        <div class="rounded-2xl bg-white border border-slate-200 shadow-sm p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div class="flex items-start gap-4">
-            <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-emerald-500/20 to-cyan-500/20 border border-emerald-500/40 flex items-center justify-center shrink-0 text-emerald-300 font-extrabold text-base">
+            <div class="w-12 h-12 rounded-2xl bg-navy-900 text-emerald-300 flex items-center justify-center shrink-0 font-extrabold text-base">
               NT
             </div>
             <div>
-              <p class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-1">Direct Principal Access &bull; Local to Georgia</p>
-              <h2 class="text-xl font-bold text-white mb-1">Work Directly With David Noah Touchstone</h2>
-              <p class="text-sm text-slate-400 max-w-2xl leading-relaxed">
-                No overseas tier-1 call center or rotating account reps. Meridian Cloud Defense serves CPA firms, law offices, dental/medical clinics, freight brokers, insurance agencies, and contractors across <strong class="text-slate-200">Paulding, Cobb, Fulton, Cherokee &amp; Douglas Counties</strong>.
+              <p class="text-xs font-bold uppercase tracking-widest text-brand-emerald mb-1">Direct Principal Access &bull; Local to Georgia</p>
+              <h2 class="text-xl font-bold text-slate-900 mb-1">Work Directly With David Noah Touchstone</h2>
+              <p class="text-sm text-slate-600 max-w-2xl leading-relaxed">
+                No overseas tier-1 call center or rotating account reps. Meridian Cloud Defense serves CPA firms, law offices, dental/medical clinics, freight brokers, insurance agencies, and contractors across <strong class="text-slate-900">Paulding, Cobb, Fulton, Cherokee &amp; Douglas Counties</strong>.
               </p>
             </div>
           </div>
           <div class="flex flex-col sm:flex-row lg:flex-col gap-2.5 shrink-0">
-            <a href="mailto:ntouchst@meridianclouddefense.com" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-navy-950 hover:bg-navy-800 border border-slate-700 text-xs font-semibold text-slate-200 transition-colors">
-              <i data-lucide="mail" class="w-4 h-4 text-emerald-400"></i>
+            <a href="mailto:ntouchst@meridianclouddefense.com" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-300 text-xs font-semibold text-slate-800 transition-colors">
+              <i data-lucide="mail" class="w-4 h-4 text-brand-emerald"></i>
               <span>ntouchst@meridianclouddefense.com</span>
             </a>
-            <button type="button" onclick="openModal()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-xs transition-colors cursor-pointer">
+            <button type="button" onclick="openModal()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-bold text-xs transition-colors cursor-pointer">
               <span>Schedule 20-Min Review</span>
               <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
             </button>
@@ -308,15 +302,15 @@
     </section>
   </main>
 
-  <footer class="border-t border-slate-800/80 bg-navy-950 py-10">
+  <footer class="border-t border-[#1e2f4a] bg-navy-900 py-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <a href="index.html" class="flex items-center gap-2.5">
         <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
         <span class="text-sm font-semibold text-white">Meridian Cloud Defense</span>
       </a>
-      <p class="text-xs text-slate-500 text-center sm:text-right">
+      <p class="text-xs text-slate-400 text-center sm:text-right">
         &copy; <span id="current-year"></span> Meridian Cloud Defense. All rights reserved. Co-Managed Microsoft 365 &amp; Google Workspace Security &amp; Cyber-Insurance Readiness.<br />
-        <span class="text-[11px] text-slate-500/85">Not an insurance broker, underwriter, or legal advisor. Technical readiness services do not guarantee policy approval, claim payment, or zero-breach outcomes.</span>
+        <span class="text-[11px] text-slate-400/80">Not an insurance broker, underwriter, or legal advisor. Technical readiness services do not guarantee policy approval, claim payment, or zero-breach outcomes.</span>
       </p>
     </div>
   </footer>
