@@ -1,5 +1,8 @@
 // Shared site chrome behaviors: mobile nav, footer year, Lucide icons, and Formspree consultation modal.
 (function () {
+  // Optional: paste your live Calendly or Microsoft Bookings 20-min URL here to show an instant booking button after form submission.
+  const BOOKING_URL = '';
+
   const MODAL_HTML = `
   <div
     id="consultation-modal"
@@ -160,9 +163,10 @@
           <i data-lucide="check-circle-2" class="w-8 h-8 text-emerald-700"></i>
         </div>
         <h3 class="text-2xl font-bold text-slate-900 mb-2">Request Received</h3>
-        <p id="confirmation-summary" class="text-sm text-slate-600 leading-relaxed mb-6">
+        <p id="confirmation-summary" class="text-sm text-slate-600 leading-relaxed mb-5">
           Thank you. A principal advisor from Meridian Cloud Defense will reach out within one business day to schedule your readiness review.
         </p>
+        <div id="instant-booking-slot" class="mb-5"></div>
         <button
           type="button"
           onclick="closeModal()"
@@ -211,6 +215,14 @@
     const contextBanner = document.getElementById('readiness-context-banner');
     const contextText = document.getElementById('readiness-context-text');
     const confirmationSummary = document.getElementById('confirmation-summary');
+    const bookingSlot = document.getElementById('instant-booking-slot');
+    if (bookingSlot) {
+      if (BOOKING_URL) {
+        bookingSlot.innerHTML = `<a href="${BOOKING_URL}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-6 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm transition-colors"><span>Pick a 20-Min Time Slot &rarr;</span></a>`;
+      } else {
+        bookingSlot.innerHTML = `<p class="text-xs text-slate-500">Want to lock a time right away? Email <a href="mailto:ntouchst@meridianclouddefense.com" class="font-semibold text-emerald-700 hover:underline">ntouchst@meridianclouddefense.com</a> directly.</p>`;
+      }
+    }
     const formError = document.getElementById('form-error');
     const submitBtn = document.getElementById('submit-btn');
     const defaultSubmitLabel = submitBtn ? submitBtn.textContent.trim() : 'Submit Readiness Review Request';

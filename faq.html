@@ -163,16 +163,40 @@
     </section>
   </main>
 
-  <footer class="border-t border-[#1e2f4a] bg-[#0b1526] py-10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <a href="index.html" class="flex items-center gap-2.5">
-        <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
-        <span class="text-sm font-semibold text-white">Meridian Cloud Defense</span>
-      </a>
-      <p class="text-xs text-slate-400 text-center sm:text-right">
-        &copy; <span id="current-year"></span> Meridian Cloud Defense. All rights reserved. Co-Managed Microsoft 365 &amp; Google Workspace Security &amp; Cyber-Insurance Readiness.<br />
-        <span class="text-[11px] text-slate-400/80">Not an insurance broker, underwriter, or legal advisor. Technical readiness services do not guarantee policy approval, claim payment, or zero-breach outcomes.</span>
-      </p>
+  <footer class="border-t border-[#1e2f4a] bg-[#0b1526] py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-white/10">
+        <div class="md:col-span-5">
+          <a href="index.html" class="inline-flex items-center gap-2.5 mb-3">
+            <i data-lucide="shield-check" class="w-5 h-5 text-emerald-400"></i>
+            <span class="text-base font-bold text-white">Meridian Cloud Defense</span>
+          </a>
+          <p class="text-xs text-slate-400 leading-relaxed max-w-sm">Co-managed Microsoft 365 &amp; Google Workspace security, 24/7 Huntress ITDR, and cyber-insurance readiness for 10–50 seat teams across Paulding, Cobb, Fulton, Cherokee &amp; Douglas Counties.</p>
+        </div>
+        <div class="md:col-span-3">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-3">Pages</p>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li><a href="microsoft-365.html" class="hover:text-white transition-colors">Microsoft 365 Security</a></li>
+            <li><a href="google-workspace.html" class="hover:text-white transition-colors">Google Workspace Security</a></li>
+            <li><a href="readiness.html" class="hover:text-white transition-colors">Readiness Check</a></li>
+            <li><a href="pricing.html" class="hover:text-white transition-colors">Pricing</a></li>
+            <li><a href="faq.html" class="hover:text-white transition-colors">FAQ &amp; Onboarding</a></li>
+          </ul>
+        </div>
+        <div class="md:col-span-4">
+          <p class="text-[11px] font-bold uppercase tracking-wider text-slate-300 mb-3">Direct Contact</p>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li><a href="mailto:ntouchst@meridianclouddefense.com" class="hover:text-white transition-colors">ntouchst@meridianclouddefense.com</a></li>
+            <li>Noah Touchstone &bull; Principal Advisor</li>
+            <li>Metro Atlanta &amp; North Georgia</li>
+            <li class="pt-1"><button type="button" onclick="openModal()" class="text-emerald-300 hover:text-emerald-200 font-semibold cursor-pointer">Schedule a 20-Min Review &rarr;</button></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-400/85">
+        <span>&copy; <span id="current-year"></span> Meridian Cloud Defense. All rights reserved.</span>
+        <span class="text-center sm:text-right">Not an insurance broker, underwriter, or legal advisor. Technical readiness services do not guarantee policy approval, claim payment, or zero-breach outcomes.</span>
+      </div>
     </div>
   </footer>
 
