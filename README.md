@@ -4,7 +4,7 @@ Multi-page static website for **Meridian Cloud Defense** — Co-Managed Microsof
 
 ## Structure
 - `index.html` — Home page with interactive 3D hero & overview cards
-- `microsoft-365.html` — Microsoft 365 & Entra ID security, 10-day hardening sprint, and interactive 3D ITDR + HITL flow
+- `microsoft-365.html` — Microsoft 365 & Entra ID security, 30-day phased onboarding, and interactive 3D ITDR + HITL flow
 - `google-workspace.html` — Google Workspace security, Gmail/Drive/OAuth hardening, and interactive 3D Workspace view
 - `readiness.html` — Interactive Cyber-Insurance Readiness & Tier Calculator (`?platform=m365|gws`)
 - `pricing.html` — Unified flat-rate pricing (`Microsoft 365` | `Google Workspace` | `Compare Side-by-Side`, `?platform=m365|gws|compare`)
