@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pricing | Meridian Cloud Defense</title>
+  <meta name="description" content="Transparent flat-rate monthly pricing for Microsoft 365 and Google Workspace security. Core ($1,500), Growth ($2,400), and Executive ($3,900) with $0 setup fees." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/tailwind-config.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-navy-950 text-slate-200 font-sans antialiased selection:bg-emerald-500/30 selection:text-emerald-200 overflow-x-hidden min-h-screen flex flex-col">
+
+  <div class="fixed inset-0 -z-10 pointer-events-none">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(16,185,129,0.09),_transparent_55%)]"></div>
+  </div>
+
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-navy-950/85 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between py-3.5">
+        <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500/20 to-cyan-500/20 border border-emerald-500/40 flex items-center justify-center shadow-lg shadow-emerald-950/40 group-hover:border-emerald-400 transition-colors">
+            <i data-lucide="shield-check" class="w-5 h-5 text-emerald-400"></i>
+          </div>
+          <div class="flex flex-col">
+            <span class="text-sm sm:text-base font-bold tracking-tight text-white leading-tight">Meridian</span>
+            <span class="text-[11px] font-medium tracking-wider uppercase text-slate-400 leading-tight">Cloud Defense</span>
+          </div>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300 whitespace-nowrap" aria-label="Primary navigation">
+          <a href="microsoft-365.html" class="hover:text-emerald-400 transition-colors">Microsoft 365</a>
+          <a href="google-workspace.html" class="hover:text-cyan-400 transition-colors">Google Workspace</a>
+          <a href="readiness.html" class="hover:text-emerald-400 transition-colors">Readiness Check</a>
+          <a href="pricing.html" aria-current="page" class="text-emerald-400 font-semibold">Pricing</a>
+          <a href="faq.html" class="hover:text-emerald-400 transition-colors">FAQ</a>
+        </nav>
+
+        <div class="flex items-center gap-3">
+          <button type="button" onclick="openModal()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-semibold text-sm shadow-lg shadow-emerald-500/20 transition-all cursor-pointer whitespace-nowrap">
+            <span>Book a Readiness Review</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </button>
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" class="lg:hidden p-2.5 rounded-xl border border-slate-800 bg-navy-900 text-slate-300 hover:text-white hover:border-slate-700 transition-colors">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-slate-800/80 space-y-2">
+        <a href="microsoft-365.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-emerald-400">Microsoft 365</a>
+        <a href="google-workspace.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-cyan-400">Google Workspace</a>
+        <a href="readiness.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-emerald-400">Readiness Check</a>
+        <a href="pricing.html" aria-current="page" class="block px-3 py-2.5 rounded-lg text-sm font-semibold bg-navy-800 text-emerald-400">Pricing</a>
+        <a href="faq.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-emerald-400">FAQ</a>
+        <button type="button" onclick="openModal()" class="w-full mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-semibold text-sm transition-colors">
+          <span>Book a Readiness Review</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 py-14 sm:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <p class="text-xs font-bold uppercase tracking-widest text-emerald-400 mb-3">Transparent Flat-Rate Pricing</p>
+        <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-4">
+          Simple Monthly Subscriptions for Microsoft 365 &amp; Google Workspace
+        </h1>
+        <p class="text-slate-400 text-base sm:text-lg mb-7">
+          Zero hourly billing. <strong class="text-white">$0 upfront setup fees</strong> on a 12-month term (typical Atlanta MSP onboarding runs $1,000–$3,000). One flat parity rate card covers either platform.
+        </p>
+
+        <div class="inline-flex flex-wrap justify-center p-1 rounded-xl bg-navy-900 border border-slate-800 gap-1" role="tablist" aria-label="Pricing view">
+          <button type="button" id="price-tab-m365" role="tab" aria-selected="true" onclick="setPricingView('m365')" class="price-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-emerald-500 text-navy-950 shadow cursor-pointer">Microsoft 365</button>
+          <button type="button" id="price-tab-gws" role="tab" aria-selected="false" onclick="setPricingView('gws')" class="price-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all text-slate-300 hover:text-white cursor-pointer">Google Workspace</button>
+          <button type="button" id="price-tab-compare" role="tab" aria-selected="false" onclick="setPricingView('compare')" class="price-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all text-slate-300 hover:text-white cursor-pointer">Compare Side-by-Side</button>
+        </div>
+      </div>
+
+      <!-- M365 Panel -->
+      <div id="pricing-panel-m365" class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        <div class="p-8 rounded-2xl bg-navy-900/80 border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="text-xl font-bold text-white">Core Shield</h2>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-800 text-slate-300">10–15 Users</span>
+            </div>
+            <div class="flex items-baseline gap-1.5 mb-1">
+              <span class="text-4xl font-extrabold text-white">$1,500</span>
+              <span class="text-sm text-slate-400">/month</span>
+            </div>
+            <p class="text-xs text-slate-400 mb-1">~$100–$150/user/mo &bull; Avg 13u = $115/u</p>
+            <p class="text-xs font-medium text-emerald-400 mb-6">$0 upfront setup fee &bull; 12-mo term</p>
+            <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Full 10-day M365 &amp; Entra ID hardening</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>24/7 Huntress ITDR &amp; alert triage</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Security Awareness Training (SAT)</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Nightly CIPP drift audits &amp; 1-page Exec Brief</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="openModal('Core Shield (10–15 Users)', 13, 'Microsoft 365')" class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm border border-slate-700 transition-colors cursor-pointer">Select Core Shield</button>
+        </div>
+
+        <div class="relative p-8 rounded-2xl bg-gradient-to-b from-navy-800 to-navy-900 border-2 border-emerald-500/70 shadow-2xl shadow-emerald-950/50 flex flex-col justify-between">
+          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2">
+            <span class="px-3.5 py-1 rounded-full bg-emerald-500 text-navy-950 text-xs font-extrabold uppercase tracking-wider shadow-lg">Most Popular</span>
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-4 mt-1">
+              <h2 class="text-xl font-bold text-white">Growth Shield</h2>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">16–30 Users</span>
+            </div>
+            <div class="flex items-baseline gap-1.5 mb-1">
+              <span class="text-4xl font-extrabold text-white">$2,400</span>
+              <span class="text-sm text-slate-400">/month</span>
+            </div>
+            <p class="text-xs text-slate-400 mb-1">~$80–$150/user/mo &bull; Avg 23u = $104/u</p>
+            <p class="text-xs font-medium text-emerald-400 mb-6">$0 upfront setup fee &bull; Co-managed IT ready</p>
+            <ul class="space-y-3.5 text-sm text-slate-200 mb-8">
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span class="font-semibold text-white">Everything in Core Shield, plus:</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Managed onboarding &amp; offboarding (up to 5/mo)</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>M365 license optimization &amp; waste cleanup</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Quarterly review &amp; cyber-insurance renewal packet</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="openModal('Growth Shield (16–30 Users)', 23, 'Microsoft 365')" class="w-full py-3.5 px-4 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-sm shadow-lg shadow-emerald-500/20 transition-colors cursor-pointer">Select Growth Shield</button>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-navy-900/80 border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="text-xl font-bold text-white">Executive Shield</h2>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">31–50 Users</span>
+            </div>
+            <div class="flex items-baseline gap-1.5 mb-1">
+              <span class="text-4xl font-extrabold text-white">$3,900</span>
+              <span class="text-sm text-slate-400">/month</span>
+            </div>
+            <p class="text-xs text-slate-400 mb-1">~$78–$126/user/mo &bull; Avg 40u = $97.50/u</p>
+            <p class="text-xs font-medium text-emerald-400 mb-6">$0 upfront setup fee &bull; Full BEC &amp; QBR governance</p>
+            <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span class="font-semibold text-white">Everything in Growth Shield, plus:</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span>Executive wire-fraud &amp; impersonation controls</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span>Priority lifecycle management (up to 10/mo)</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span>Custom compliance QBR &amp; underwriter sign-off</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="openModal('Executive Shield (31–50 Users)', 40, 'Microsoft 365')" class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm border border-slate-700 transition-colors cursor-pointer">Select Executive Shield</button>
+        </div>
+      </div>
+
+      <!-- Google Workspace Panel -->
+      <div id="pricing-panel-gws" class="hidden grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+        <div class="p-8 rounded-2xl bg-navy-900/80 border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="text-xl font-bold text-white">Workspace Core</h2>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-800 text-slate-300">10–15 Users</span>
+            </div>
+            <div class="flex items-baseline gap-1.5 mb-1">
+              <span class="text-4xl font-extrabold text-white">$1,500</span>
+              <span class="text-sm text-slate-400">/month</span>
+            </div>
+            <p class="text-xs text-slate-400 mb-1">~$100–$150/user/mo &bull; Avg 13u = $115/u</p>
+            <p class="text-xs font-medium text-cyan-400 mb-6">$0 upfront setup fee &bull; 12-mo term</p>
+            <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span>Google Admin &amp; phishing-resistant 2SV hardening</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span>24/7 Huntress ITDR for Workspace &amp; OAuth triage</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span>Security Awareness Training (SAT)</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span>Monthly drift audits &amp; 1-page Exec Brief</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="openModal('Workspace Core (10–15 Users)', 13, 'Google Workspace')" class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm border border-slate-700 transition-colors cursor-pointer">Select Workspace Core</button>
+        </div>
+
+        <div class="relative p-8 rounded-2xl bg-gradient-to-b from-navy-800 to-navy-900 border-2 border-cyan-500/70 shadow-2xl shadow-cyan-950/40 flex flex-col justify-between">
+          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2">
+            <span class="px-3.5 py-1 rounded-full bg-cyan-400 text-navy-950 text-xs font-extrabold uppercase tracking-wider shadow-lg">Most Popular</span>
+          </div>
+          <div>
+            <div class="flex items-center justify-between mb-4 mt-1">
+              <h2 class="text-xl font-bold text-white">Workspace Growth</h2>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-cyan-500/15 text-cyan-300 border border-cyan-500/30">16–30 Users</span>
+            </div>
+            <div class="flex items-baseline gap-1.5 mb-1">
+              <span class="text-4xl font-extrabold text-white">$2,400</span>
+              <span class="text-sm text-slate-400">/month</span>
+            </div>
+            <p class="text-xs text-slate-400 mb-1">~$80–$150/user/mo &bull; Avg 23u = $104/u</p>
+            <p class="text-xs font-medium text-cyan-400 mb-6">$0 upfront setup fee &bull; Co-managed IT ready</p>
+            <ul class="space-y-3.5 text-sm text-slate-200 mb-8">
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span class="font-semibold text-white">Everything in Workspace Core, plus:</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span>Onboarding &amp; offboarding w/ Drive/Mail transfer (up to 5/mo)</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span>License &amp; third-party OAuth app cleanup</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0 mt-0.5"></i><span>Quarterly review &amp; cyber-insurance renewal packet</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="openModal('Workspace Growth (16–30 Users)', 23, 'Google Workspace')" class="w-full py-3.5 px-4 rounded-xl bg-cyan-400 hover:bg-cyan-300 text-navy-950 font-bold text-sm shadow-lg shadow-cyan-500/20 transition-colors cursor-pointer">Select Workspace Growth</button>
+        </div>
+
+        <div class="p-8 rounded-2xl bg-navy-900/80 border border-slate-800 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="text-xl font-bold text-white">Workspace Executive</h2>
+              <span class="px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">31–50 Users</span>
+            </div>
+            <div class="flex items-baseline gap-1.5 mb-1">
+              <span class="text-4xl font-extrabold text-white">$3,900</span>
+              <span class="text-sm text-slate-400">/month</span>
+            </div>
+            <p class="text-xs text-slate-400 mb-1">~$78–$126/user/mo &bull; Avg 40u = $97.50/u</p>
+            <p class="text-xs font-medium text-cyan-400 mb-6">$0 upfront setup fee &bull; Full DLP &amp; BEC defense</p>
+            <ul class="space-y-3.5 text-sm text-slate-300 mb-8">
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span class="font-semibold text-white">Everything in Workspace Growth, plus:</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Gmail wire-fraud, DMARC &amp; impersonation controls</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Drive DLP governance &amp; priority lifecycle (up to 10/mo)</span></li>
+              <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5"></i><span>Custom compliance QBR &amp; underwriter sign-off</span></li>
+            </ul>
+          </div>
+          <button type="button" onclick="openModal('Workspace Executive (31–50 Users)', 40, 'Google Workspace')" class="w-full py-3 px-4 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-sm border border-slate-700 transition-colors cursor-pointer">Select Workspace Executive</button>
+        </div>
+      </div>
+
+      <!-- Compare Side-by-Side Panel -->
+      <div id="pricing-panel-compare" class="hidden rounded-2xl bg-navy-900 border border-slate-800 overflow-x-auto shadow-xl">
+        <table class="w-full text-left text-sm min-w-[680px]">
+          <thead>
+            <tr class="border-b border-slate-800 bg-navy-950/70 text-xs uppercase tracking-wider text-slate-400">
+              <th class="py-4 px-5">Plan / Seat Band</th>
+              <th class="py-4 px-5">Monthly Rate</th>
+              <th class="py-4 px-5">Per-User Equivalent</th>
+              <th class="py-4 px-5 text-emerald-400">Microsoft 365 Focus</th>
+              <th class="py-4 px-5 text-cyan-400">Google Workspace Focus</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800/80 text-slate-300">
+            <tr class="hover:bg-navy-800/40 transition-colors">
+              <td class="py-4 px-5 font-semibold text-white">Core Shield / Core<br><span class="text-xs font-normal text-slate-400">10–15 Users</span></td>
+              <td class="py-4 px-5 font-bold text-white">$1,500/mo<br><span class="text-xs font-normal text-emerald-400">$0 setup</span></td>
+              <td class="py-4 px-5">$100–$150/u<br><span class="text-xs text-slate-400">Avg 13u: $115/u</span></td>
+              <td class="py-4 px-5 text-xs">Entra ID hardening, Conditional Access, 24/7 Huntress ITDR, SAT, CIPP drift brief</td>
+              <td class="py-4 px-5 text-xs">2SV/Passkeys, OAuth app blocklist, 24/7 Huntress ITDR, SAT, monthly Workspace brief</td>
+            </tr>
+            <tr class="bg-navy-800/30 hover:bg-navy-800/50 transition-colors">
+              <td class="py-4 px-5 font-semibold text-white">Growth Shield / Growth<br><span class="text-xs font-normal text-emerald-400">16–30 Users &bull; Popular</span></td>
+              <td class="py-4 px-5 font-bold text-white">$2,400/mo<br><span class="text-xs font-normal text-emerald-400">$0 setup</span></td>
+              <td class="py-4 px-5">$80–$150/u<br><span class="text-xs text-slate-400">Avg 23u: $104/u</span></td>
+              <td class="py-4 px-5 text-xs">Core + lifecycle (up to 5/mo), M365 license optimization, quarterly insurer packet</td>
+              <td class="py-4 px-5 text-xs">Core + Drive/Mail transfer lifecycle (5/mo), OAuth cleanup, quarterly insurer packet</td>
+            </tr>
+            <tr class="hover:bg-navy-800/40 transition-colors">
+              <td class="py-4 px-5 font-semibold text-white">Executive Shield / Exec<br><span class="text-xs font-normal text-slate-400">31–50 Users</span></td>
+              <td class="py-4 px-5 font-bold text-white">$3,900/mo<br><span class="text-xs font-normal text-emerald-400">$0 setup</span></td>
+              <td class="py-4 px-5">$78–$126/u<br><span class="text-xs text-slate-400">Avg 40u: $97.50/u</span></td>
+              <td class="py-4 px-5 text-xs">Growth + wire-fraud/BEC controls, lifecycle (10/mo), custom QBR &amp; underwriter sign-off</td>
+              <td class="py-4 px-5 text-xs">Growth + Gmail BEC &amp; Drive DLP controls, lifecycle (10/mo), QBR &amp; underwriter sign-off</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="p-4 bg-navy-950/60 border-t border-slate-800 text-xs text-slate-400 flex flex-wrap items-center justify-between gap-2">
+          <span>Note: Underlying Microsoft 365 / Google Workspace SaaS licenses are billed directly by your vendor.</span>
+          <a href="readiness.html" class="text-emerald-400 hover:text-emerald-300 font-semibold">Need help sizing? Run the Readiness Check &rarr;</a>
+        </div>
+      </div>
+
+      <!-- Anchor Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mt-10">
+        <div class="p-5 rounded-2xl bg-navy-900/70 border border-slate-800">
+          <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">
+            <i data-lucide="bar-chart-3" class="w-4 h-4"></i><span>2026 Metro Atlanta Benchmark</span>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">Save 40–55% vs. Full-Service MSPs</p>
+          <p class="text-xs text-slate-400 leading-relaxed">Full-service Atlanta MSPs typically charge <strong class="text-slate-200">$120–$250+/user/mo</strong> plus $1k–$3k onboarding. Co-managed security runs <strong class="text-slate-200">$75–$140/user/mo</strong>—Meridian locks you cleanly in the middle at <strong class="text-emerald-400">$78–$115/user/mo</strong>.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-navy-900/70 border border-slate-800">
+          <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
+            <i data-lucide="shield-minus" class="w-4 h-4 text-amber-400"></i><span>Clean Co-Managed Boundaries</span>
+          </div>
+          <p class="text-sm font-semibold text-white mb-1">What’s Strictly Excluded</p>
+          <p class="text-xs text-slate-400 leading-relaxed">Workstations, printers, Wi-Fi, VoIP, on-prem servers, and LOB apps (QuickBooks/ERP/EHR) stay with your existing IT/MSP. We focus 100% on cloud identity, email defense, drift protection, and cyber-insurance governance.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-navy-900/70 border border-cyan-500/30 flex flex-col justify-between gap-3">
+          <div>
+            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-cyan-400 mb-2">
+              <i data-lucide="layers" class="w-4 h-4"></i><span>Custom Quotes</span>
+            </div>
+            <p class="text-sm font-semibold text-white mb-1">Hybrid Tenants, 51+ Users &amp; Compliance</p>
+            <p class="text-xs text-slate-400 leading-relaxed">Running both M365 &amp; Google Workspace, over 50 seats, or need <strong class="text-slate-200">HIPAA / CMMC Level 2</strong> overlays (market add-on: +$30–$90/user/mo)? We scope those transparently on a quick call.</p>
+          </div>
+          <button type="button" onclick="openModal('Hybrid / 51+ / Compliance Overlay (Custom Quote)', 35, 'Both (Hybrid)')" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-xs border border-slate-700 transition-colors cursor-pointer">
+            <span>Request Custom Scope</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="border-t border-slate-800/80 bg-navy-950 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5">
+        <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
+        <span class="text-sm font-semibold text-white">Meridian Cloud Defense</span>
+      </a>
+      <p class="text-xs text-slate-500 text-center sm:text-right">
+        &copy; <span id="current-year"></span> Meridian Cloud Defense. All rights reserved. Co-Managed Microsoft 365 &amp; Google Workspace Security &amp; Cyber-Insurance Readiness.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    function setPricingView(view) {
+      const panels = {
+        m365: document.getElementById('pricing-panel-m365'),
+        gws: document.getElementById('pricing-panel-gws'),
+        compare: document.getElementById('pricing-panel-compare'),
+      };
+      const tabs = {
+        m365: document.getElementById('price-tab-m365'),
+        gws: document.getElementById('price-tab-gws'),
+        compare: document.getElementById('price-tab-compare'),
+      };
+      Object.keys(panels).forEach((k) => {
+        const active = k === view;
+        panels[k].classList.toggle('hidden', !active);
+        tabs[k].setAttribute('aria-selected', active ? 'true' : 'false');
+        tabs[k].className = 'price-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer ' + (active ? (k === 'gws' ? 'bg-cyan-400' : 'bg-emerald-500') + ' text-navy-950 shadow' : 'text-slate-300 hover:text-white');
+      });
+    }
+
+    const params = new URLSearchParams(window.location.search);
+    const initial = params.get('platform');
+    if (initial === 'gws' || initial === 'compare') setPricingView(initial);
+  </script>
+  <script src="assets/site.js"></script>
+</body>
+</html>
