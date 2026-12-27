@@ -33,7 +33,13 @@
 
         <form id="consultation-form" action="https://formspree.io/f/mnpvlnjw" method="POST" class="space-y-4">
           <input type="hidden" name="_subject" value="New Meridian Cloud Defense Consultation Request" />
+          <input type="hidden" id="lead-readiness-score" name="readiness_score" value="" />
+          <input type="hidden" id="lead-priority-gaps" name="priority_gaps" value="" />
           <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div id="readiness-context-banner" class="hidden items-center gap-2 px-3 py-2 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-xs text-cyan-200">
+            <i data-lucide="clipboard-check" class="w-4 h-4 text-cyan-400 shrink-0"></i>
+            <span id="readiness-context-text"></span>
+          </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
               <label for="lead-name" class="block text-xs font-semibold text-slate-300 mb-1.5">Full Name *</label>
@@ -107,16 +113,16 @@
                 class="w-full h-[42px] px-3 py-2.5 rounded-xl bg-navy-950 border border-slate-700 text-sm text-white focus:outline-none focus:border-emerald-400"
               >
                 <optgroup label="Microsoft 365">
-                  <option value="Core Shield (10–15 Users)">Core Shield (10–15 Users — $1,500/mo)</option>
-                  <option value="Growth Shield (16–30 Users)" selected>Growth Shield (16–30 Users — $2,400/mo)</option>
-                  <option value="Executive Shield (31–50 Users)">Executive Shield (31–50 Users — $3,900/mo)</option>
+                  <option value="Core Shield (10–15 Users)">Core Shield — $1,500/mo (10–15u)</option>
+                  <option value="Growth Shield (16–30 Users)" selected>Growth Shield — $2,400/mo (16–30u)</option>
+                  <option value="Executive Shield (31–50 Users)">Executive Shield — $3,900/mo (31–50u)</option>
                 </optgroup>
                 <optgroup label="Google Workspace">
-                  <option value="Workspace Core (10–15 Users)">Workspace Core (10–15 Users — $1,500/mo)</option>
-                  <option value="Workspace Growth (16–30 Users)">Workspace Growth (16–30 Users — $2,400/mo)</option>
-                  <option value="Workspace Executive (31–50 Users)">Workspace Executive (31–50 Users — $3,900/mo)</option>
+                  <option value="Workspace Core (10–15 Users)">Workspace Core — $1,500/mo (10–15u)</option>
+                  <option value="Workspace Growth (16–30 Users)">Workspace Growth — $2,400/mo (16–30u)</option>
+                  <option value="Workspace Executive (31–50 Users)">Workspace Executive — $3,900/mo (31–50u)</option>
                 </optgroup>
-                <option value="Hybrid / 51+ / Compliance Overlay (Custom Quote)">Hybrid / 51+ / HIPAA or CMMC Overlay (Custom Quote)</option>
+                <option value="Hybrid / 51+ / Compliance Overlay (Custom Quote)">Hybrid / 51+ / Compliance (Custom)</option>
                 <option value="Not sure yet">Not sure yet — help me assess</option>
               </select>
             </div>
@@ -200,12 +206,16 @@
     const leadSeatsInput = document.getElementById('lead-seats');
     const leadPlatformSelect = document.getElementById('lead-platform');
     const leadTierSelect = document.getElementById('lead-tier');
+    const leadScoreInput = document.getElementById('lead-readiness-score');
+    const leadGapsInput = document.getElementById('lead-priority-gaps');
+    const contextBanner = document.getElementById('readiness-context-banner');
+    const contextText = document.getElementById('readiness-context-text');
     const confirmationSummary = document.getElementById('confirmation-summary');
     const formError = document.getElementById('form-error');
     const submitBtn = document.getElementById('submit-btn');
     const defaultSubmitLabel = submitBtn ? submitBtn.textContent.trim() : 'Submit Readiness Review Request';
 
-    window.openModal = function (preselectedTier, preselectedSeats, preselectedPlatform) {
+    window.openModal = function (preselectedTier, preselectedSeats, preselectedPlatform, assessmentContext) {
       formContainer.classList.remove('hidden');
       successContainer.classList.add('hidden');
       formError.classList.add('hidden');
@@ -216,6 +226,20 @@
       if (preselectedPlatform) leadPlatformSelect.value = preselectedPlatform;
       if (preselectedTier) leadTierSelect.value = preselectedTier;
       if (preselectedSeats) leadSeatsInput.value = preselectedSeats;
+
+      if (assessmentContext && typeof assessmentContext.score === 'number') {
+        const gapsArr = Array.isArray(assessmentContext.gaps) ? assessmentContext.gaps : [];
+        leadScoreInput.value = `${assessmentContext.score}%`;
+        leadGapsInput.value = gapsArr.length > 0 ? gapsArr.join(' | ') : 'Core baseline controls met';
+        contextText.textContent = `Readiness check attached: ${assessmentContext.score}% aligned (${gapsArr.length} priority ${gapsArr.length === 1 ? 'gap' : 'gaps'}).`;
+        contextBanner.classList.remove('hidden');
+        contextBanner.classList.add('flex');
+      } else {
+        leadScoreInput.value = '';
+        leadGapsInput.value = '';
+        contextBanner.classList.add('hidden');
+        contextBanner.classList.remove('flex');
+      }
 
       modal.classList.remove('hidden');
       modal.classList.add('flex');

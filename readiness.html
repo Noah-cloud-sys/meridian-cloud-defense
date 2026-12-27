@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Readiness Check &amp; Tier Calculator | Meridian Cloud Defense</title>
   <meta name="description" content="Interactive cyber-insurance readiness check and tier estimator for Microsoft 365 and Google Workspace teams (10–50 seats)." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="canonical" href="https://meridianclouddefense.com/readiness.html" />
+  <meta property="og:title" content="Cyber-Insurance Readiness Check | Meridian Cloud Defense" />
+  <meta property="og:description" content="Score your Microsoft 365 or Google Workspace security posture and match your exact monthly tier in 60 seconds." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://meridianclouddefense.com/readiness.html" />
+  <meta property="og:image" content="https://meridianclouddefense.com/assets/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://meridianclouddefense.com/assets/og-card.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -191,10 +200,11 @@
                 </div>
               </div>
               <p id="matched-tier-desc" class="text-xs text-slate-400 mb-4"></p>
-              <button type="button" onclick="openModal(currentTierLabel, currentSeats, PLATFORMS[currentPlatform].name)" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-sm transition-colors cursor-pointer">
-                <span>Lock In Readiness Review</span>
+              <button type="button" onclick="openModalWithReadiness()" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-navy-950 font-bold text-sm transition-colors cursor-pointer">
+                <span>Send My Gap Report &amp; Book Review</span>
                 <i data-lucide="arrow-right" class="w-4 h-4"></i>
               </button>
+              <p class="mt-2 text-[11px] text-center text-slate-400">Your score &amp; checked gaps attach automatically—no need to repeat yourself.</p>
               <a id="compare-pricing-link" href="pricing.html?platform=m365" class="mt-3 block text-center text-xs font-medium text-slate-400 hover:text-emerald-400 transition-colors">Compare all tiers on the Pricing page &rarr;</a>
             </div>
           </div>
@@ -235,6 +245,8 @@
     let currentPlatform = 'm365';
     let currentTierLabel = 'Growth Shield (16–30 Users)';
     let currentSeats = 23;
+    let currentScore = 40;
+    let currentGaps = [];
 
     const PLATFORMS = {
       m365: {
@@ -310,6 +322,8 @@
         else gaps.push(cb.dataset.gap);
       });
       const score = Math.round((checked / postureCheckboxes.length) * 100);
+      currentScore = score;
+      currentGaps = gaps;
       readinessScoreEl.textContent = `${score}%`;
       readinessBarEl.style.width = `${score}%`;
 
@@ -343,6 +357,13 @@
           gapsListEl.appendChild(li);
         });
       }
+    }
+
+    function openModalWithReadiness() {
+      openModal(currentTierLabel, currentSeats, PLATFORMS[currentPlatform].name, {
+        score: currentScore,
+        gaps: currentGaps,
+      });
     }
 
     seatSlider.addEventListener('input', updateEstimator);
