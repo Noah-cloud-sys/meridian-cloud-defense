@@ -80,8 +80,11 @@
         <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-4">
           Simple Monthly Subscriptions for Microsoft 365 &amp; Google Workspace
         </h1>
-        <p class="text-slate-400 text-base sm:text-lg mb-7">
+        <p class="text-slate-400 text-base sm:text-lg mb-4">
           Zero hourly billing. <strong class="text-white">$0 upfront setup fees</strong> on a 12-month term (typical Atlanta MSP onboarding runs $1,000–$3,000). One flat parity rate card covers either platform.
+        </p>
+        <p class="text-xs text-slate-400 bg-navy-900/70 border border-slate-800 rounded-xl px-4 py-2.5 inline-block mb-7">
+          Flat rates below cover <strong class="text-white">one single-tenant environment (10–50 users)</strong> on recommended base licensing. <a href="#scope-addons" class="text-cyan-400 hover:text-cyan-300 font-semibold underline underline-offset-2">Add-ons &amp; exclusions are billed separately &darr;</a>
         </p>
 
         <div class="inline-flex flex-wrap justify-center p-1 rounded-xl bg-navy-900 border border-slate-800 gap-1" role="tablist" aria-label="Pricing view">
@@ -277,64 +280,94 @@
         </div>
       </div>
 
-      <!-- Anchor Cards -->
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5 mt-10">
-        <div class="p-5 rounded-2xl bg-navy-900/70 border border-slate-800">
+      <!-- Market Positioning Anchor -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 mt-10">
+        <div class="p-6 rounded-2xl bg-navy-900/70 border border-slate-800">
           <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">
             <i data-lucide="bar-chart-3" class="w-4 h-4"></i><span>2026 Metro Atlanta Benchmark</span>
           </div>
-          <p class="text-sm font-semibold text-white mb-1">Save 40–55% vs. Full-Service MSPs</p>
-          <p class="text-xs text-slate-400 leading-relaxed">Full-service Atlanta MSPs typically charge <strong class="text-slate-200">$120–$250+/user/mo</strong> plus $1k–$3k onboarding. Co-managed security runs <strong class="text-slate-200">$75–$140/user/mo</strong>—Meridian locks you cleanly in the middle at <strong class="text-emerald-400">$78–$115/user/mo</strong>.</p>
+          <p class="text-base font-semibold text-white mb-1.5">Pay for Cloud Security—Not Helpdesk Overhead</p>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            Full-service Atlanta MSPs typically charge <strong class="text-slate-200">$120–$250+/user/mo</strong> because they bundle desktop helpdesk, printers, Wi-Fi, and on-site visits. <strong class="text-slate-200">Co-managed cloud security alone</strong> runs <strong class="text-slate-200">$75–$140/user/mo</strong>—Meridian prices strictly at market (<strong class="text-emerald-400">$78–$115/user/mo avg</strong>) so you keep the IT team you already have instead of paying twice.
+          </p>
         </div>
 
-        <div class="p-5 rounded-2xl bg-navy-900/70 border border-slate-800">
-          <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
-            <i data-lucide="shield-minus" class="w-4 h-4 text-amber-400"></i><span>Clean Co-Managed Boundaries</span>
-          </div>
-          <p class="text-sm font-semibold text-white mb-1">What’s Strictly Excluded</p>
-          <p class="text-xs text-slate-400 leading-relaxed">Workstations, printers, Wi-Fi, VoIP, on-prem servers, and LOB apps (QuickBooks/ERP/EHR) stay with your existing IT/MSP. We focus 100% on cloud identity, email defense, drift protection, and cyber-insurance governance.</p>
-        </div>
-
-        <div class="p-5 rounded-2xl bg-navy-900/70 border border-cyan-500/30 flex flex-col justify-between gap-3">
-          <div>
-            <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-cyan-400 mb-2">
-              <i data-lucide="layers" class="w-4 h-4"></i><span>Custom Quotes</span>
-            </div>
-            <p class="text-sm font-semibold text-white mb-1">Hybrid Tenants, 51+ Users &amp; Compliance</p>
-            <p class="text-xs text-slate-400 leading-relaxed">
-              Running both M365 &amp; Google Workspace (typical dual-tenant fee: <strong class="text-slate-200">+$500–$750/mo</strong>), over 50 seats, or need <strong class="text-slate-200">HIPAA / CMMC Level 2</strong> overlays (+$30–$90/user/mo)? We scope those transparently on a quick call.
-            </p>
-          </div>
-          <button type="button" onclick="openModal('Hybrid / 51+ / Compliance Overlay (Custom Quote)', 35, 'Both (Hybrid)')" class="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-xs border border-slate-700 transition-colors cursor-pointer">
-            <span>Request Custom Scope</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-          </button>
-        </div>
-      </div>
-
-      <!-- License Prerequisites & BEC Risk Anchor -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 mt-5">
-        <div class="p-5 rounded-2xl bg-navy-900/60 border border-slate-800 flex items-start gap-3.5">
-          <div class="w-9 h-9 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center shrink-0 mt-0.5">
-            <i data-lucide="key-round" class="w-4 h-4 text-emerald-400"></i>
-          </div>
-          <div>
-            <p class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-1">Recommended Base Licensing</p>
-            <p class="text-xs text-slate-300 leading-relaxed">
-              For native Conditional Access, DLP, and full audit logging without workarounds, we recommend <strong class="text-white">Microsoft 365 Business Premium</strong> (or E3/E5) and <strong class="text-white">Google Workspace Business Plus</strong> (or Enterprise). Lower plans are supported with noted feature limits or a guided upgrade.
-            </p>
-          </div>
-        </div>
-
-        <div class="p-5 rounded-2xl bg-navy-900/60 border border-slate-800 flex items-start gap-3.5">
+        <div class="p-6 rounded-2xl bg-navy-900/70 border border-slate-800 flex items-start gap-3.5">
           <div class="w-9 h-9 rounded-xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center shrink-0 mt-0.5">
             <i data-lucide="alert-triangle" class="w-4 h-4 text-rose-400"></i>
           </div>
           <div>
-            <p class="text-xs font-bold uppercase tracking-wider text-rose-400 mb-1">Why Proactive Beats Break-Fix</p>
+            <p class="text-xs font-bold uppercase tracking-wider text-rose-400 mb-1.5">Why Proactive Beats Break-Fix</p>
             <p class="text-xs text-slate-300 leading-relaxed">
               A single business email compromise (BEC) wire-fraud loss routinely costs <strong class="text-white">$100,000–$250,000+</strong>—plus emergency IR retainers at $300–$600/hr and potential claim denial if MFA or audit logs fail. A full year of Growth Shield is <strong class="text-emerald-400">$28,800</strong>.
             </p>
           </div>
+        </div>
+      </div>
+
+      <!-- Explicit Exclusions vs Optional Add-Ons -->
+      <div id="scope-addons" class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6 scroll-mt-24">
+        <!-- Strictly NOT Included -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-navy-900/80 border border-rose-500/25">
+          <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-800">
+            <div class="flex items-center gap-2 text-sm font-bold text-white">
+              <i data-lucide="x-circle" class="w-4 h-4 text-rose-400"></i>
+              <span>Not Included in Flat Monthly Tiers</span>
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full bg-rose-500/10 border border-rose-500/30 text-[11px] font-semibold text-rose-300">Excluded</span>
+          </div>
+          <ul class="space-y-3 text-xs sm:text-sm text-slate-300">
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="minus" class="w-4 h-4 text-rose-400 shrink-0 mt-0.5"></i>
+              <span><strong class="text-white">Base SaaS licenses</strong> — Microsoft 365 / Google Workspace seats are billed directly by Microsoft or Google.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="minus" class="w-4 h-4 text-rose-400 shrink-0 mt-0.5"></i>
+              <span><strong class="text-white">Endpoints, network &amp; helpdesk</strong> — laptops, desktops, printers, Wi-Fi, VoIP, on-prem servers, and LOB apps (QuickBooks, ERP, EHR) remain with your IT/MSP.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="minus" class="w-4 h-4 text-rose-400 shrink-0 mt-0.5"></i>
+              <span><strong class="text-white">Legal &amp; breach response retainers</strong> — forensic breach litigation, legal counsel, ransom negotiation, and indemnification.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <i data-lucide="minus" class="w-4 h-4 text-rose-400 shrink-0 mt-0.5"></i>
+              <span><strong class="text-white">Below-baseline license workarounds</strong> — we recommend <strong class="text-slate-100">M365 Business Premium</strong> or <strong class="text-slate-100">Workspace Business Plus</strong>; lower tiers may carry feature limits or a scoped setup fee.</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Optional Add-Ons (Billed Separately) -->
+        <div class="p-6 sm:p-7 rounded-2xl bg-navy-900/80 border border-cyan-500/30 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-800">
+              <div class="flex items-center gap-2 text-sm font-bold text-white">
+                <i data-lucide="plus-circle" class="w-4 h-4 text-cyan-400"></i>
+                <span>Optional Add-Ons &amp; Custom Scope</span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-[11px] font-semibold text-cyan-300">Billed Separately</span>
+            </div>
+            <ul class="space-y-3 text-xs sm:text-sm text-slate-300 mb-6">
+              <li class="flex items-start justify-between gap-3">
+                <span><strong class="text-white">Hybrid Dual-Tenant</strong><br><span class="text-xs text-slate-400">Both M365 &amp; Google Workspace active</span></span>
+                <span class="text-xs font-mono font-semibold text-cyan-300 shrink-0 pt-0.5">+$500–$750/mo</span>
+              </li>
+              <li class="flex items-start justify-between gap-3 pt-2 border-t border-slate-800/70">
+                <span><strong class="text-white">Third-Party SaaS Cloud Backup</strong><br><span class="text-xs text-slate-400">Immutable Mail, Drive &amp; SharePoint backup</span></span>
+                <span class="text-xs font-mono font-semibold text-cyan-300 shrink-0 pt-0.5">+$6–$10/u/mo</span>
+              </li>
+              <li class="flex items-start justify-between gap-3 pt-2 border-t border-slate-800/70">
+                <span><strong class="text-white">Compliance Overlays</strong><br><span class="text-xs text-slate-400">HIPAA, CMMC Level 2, or formal audit prep</span></span>
+                <span class="text-xs font-mono font-semibold text-cyan-300 shrink-0 pt-0.5">+$30–$90/u/mo</span>
+              </li>
+              <li class="flex items-start justify-between gap-3 pt-2 border-t border-slate-800/70">
+                <span><strong class="text-white">51+ User Environments</strong><br><span class="text-xs text-slate-400">Multi-site or complex tenant architectures</span></span>
+                <span class="text-xs font-mono font-semibold text-emerald-300 shrink-0 pt-0.5">Custom Quote</span>
+              </li>
+            </ul>
+          </div>
+          <button type="button" onclick="openModal('Hybrid / 51+ / Compliance Overlay (Custom Quote)', 35, 'Both (Hybrid)')" class="w-full inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-navy-800 hover:bg-navy-700 text-white font-semibold text-xs border border-slate-700 transition-colors cursor-pointer">
+            <span>Request Custom Scope Quote</span><i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+          </button>
         </div>
       </div>
     </div>
