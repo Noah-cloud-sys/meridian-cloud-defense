@@ -23,7 +23,7 @@
 </head>
 <body class="bg-[#f8fafc] text-slate-900 font-sans antialiased selection:bg-emerald-100 selection:text-emerald-900 overflow-x-hidden min-h-screen flex flex-col">
 
-  <header class="sticky top-0 z-40 border-b border-[#1e2f4a] bg-navy-900/95 backdrop-blur-md">
+  <header class="sticky top-0 z-40 border-b border-[#1e2f4a] bg-[#0b1526]/95 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between py-3.5">
         <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
@@ -45,23 +45,23 @@
         </nav>
 
         <div class="flex items-center gap-3">
-          <button type="button" onclick="openModal()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-semibold text-sm shadow-sm transition-all cursor-pointer whitespace-nowrap">
+          <button type="button" onclick="openModal()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm shadow-sm transition-all cursor-pointer whitespace-nowrap">
             <span>Book a Readiness Review</span>
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </button>
-          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" class="lg:hidden p-2.5 rounded-xl border border-slate-700 bg-navy-800 text-slate-300 hover:text-white transition-colors">
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" class="lg:hidden p-2.5 rounded-xl border border-slate-700 bg-[#13223a] text-slate-300 hover:text-white transition-colors">
             <i data-lucide="menu" class="w-5 h-5"></i>
           </button>
         </div>
       </div>
 
       <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-[#1e2f4a] space-y-2">
-        <a href="microsoft-365.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Microsoft 365</a>
-        <a href="google-workspace.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Google Workspace</a>
-        <a href="readiness.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Readiness Check</a>
-        <a href="pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Pricing</a>
-        <a href="faq.html" aria-current="page" class="block px-3 py-2.5 rounded-lg text-sm font-semibold bg-navy-800 text-emerald-300">FAQ</a>
-        <button type="button" onclick="openModal()" class="w-full mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-semibold text-sm transition-colors">
+        <a href="microsoft-365.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-[#13223a] hover:text-white">Microsoft 365</a>
+        <a href="google-workspace.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-[#13223a] hover:text-white">Google Workspace</a>
+        <a href="readiness.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-[#13223a] hover:text-white">Readiness Check</a>
+        <a href="pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-[#13223a] hover:text-white">Pricing</a>
+        <a href="faq.html" aria-current="page" class="block px-3 py-2.5 rounded-lg text-sm font-semibold bg-[#13223a] text-emerald-300">FAQ</a>
+        <button type="button" onclick="openModal()" class="w-full mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm transition-colors">
           <span>Book a Readiness Review</span>
           <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </button>
@@ -70,7 +70,7 @@
   </header>
 
   <main class="flex-1">
-    <section class="bg-navy-900 text-white py-12 sm:py-16 text-center">
+    <section class="bg-[#0b1526] text-white py-12 sm:py-16 text-center">
       <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <p class="text-xs font-bold uppercase tracking-widest text-emerald-300 mb-3">Common Questions</p>
         <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-4">
@@ -88,7 +88,7 @@
           <div class="faq-item rounded-2xl bg-white border border-slate-200 shadow-sm overflow-hidden">
             <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-6 text-left focus:outline-none cursor-pointer" aria-expanded="true">
               <span class="text-base font-semibold text-slate-900">Do you replace our existing MSP or internal IT, or work alongside them?</span>
-              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-brand-emerald shrink-0 transition-transform duration-200 rotate-180"></i>
+              <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-emerald-700 shrink-0 transition-transform duration-200 rotate-180"></i>
             </button>
             <div class="faq-content px-6 pb-6 text-sm text-slate-600 leading-relaxed">
               We operate in a <strong class="text-slate-900">co-managed model</strong>. Your existing MSP or internal IT team continues handling laptops, printers, Wi-Fi, VoIP, and day-to-day helpdesk tickets while Meridian Cloud Defense focuses exclusively on Microsoft 365 and Google Workspace security architecture, identity protection, 24/7 tenant monitoring, and cyber-insurance governance.
@@ -146,13 +146,13 @@
           </div>
         </div>
 
-        <div class="mt-14 p-8 sm:p-10 rounded-3xl bg-navy-900 text-white text-center shadow-lg">
+        <div class="mt-14 p-8 sm:p-10 rounded-3xl bg-[#0b1526] text-white text-center shadow-lg">
           <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">Ready to Close Your Cloud Security Blind Spots?</h2>
           <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto mb-6">
             Schedule a 20-minute executive readiness review. We’ll walk through your current posture, insurance renewal timeline, and exact monthly tier.
           </p>
           <div class="flex flex-wrap items-center justify-center gap-3">
-            <button type="button" onclick="openModal()" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-bold text-sm sm:text-base shadow-sm transition-all cursor-pointer">
+            <button type="button" onclick="openModal()" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm sm:text-base shadow-sm transition-all cursor-pointer">
               <span>Book a Readiness Review</span>
               <i data-lucide="calendar-check" class="w-4 h-4"></i>
             </button>
@@ -163,7 +163,7 @@
     </section>
   </main>
 
-  <footer class="border-t border-[#1e2f4a] bg-navy-900 py-10">
+  <footer class="border-t border-[#1e2f4a] bg-[#0b1526] py-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <a href="index.html" class="flex items-center gap-2.5">
         <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
@@ -188,14 +188,14 @@
           other.querySelector('.faq-content').classList.add('hidden');
           other.querySelector('.faq-trigger').setAttribute('aria-expanded', 'false');
           const otherIcon = other.querySelector('.faq-icon');
-          otherIcon.classList.remove('rotate-180', 'text-brand-emerald');
+          otherIcon.classList.remove('rotate-180', 'text-emerald-700');
           otherIcon.classList.add('text-slate-400');
         });
 
         if (!isOpen) {
           content.classList.remove('hidden');
           trigger.setAttribute('aria-expanded', 'true');
-          icon.classList.add('rotate-180', 'text-brand-emerald');
+          icon.classList.add('rotate-180', 'text-emerald-700');
           icon.classList.remove('text-slate-400');
         }
       });

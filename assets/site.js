@@ -3,7 +3,7 @@
   const MODAL_HTML = `
   <div
     id="consultation-modal"
-    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-navy-900/75 backdrop-blur-sm"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#0b1526]/75 backdrop-blur-sm"
     role="dialog"
     aria-modal="true"
     aria-labelledby="modal-title"
@@ -20,7 +20,7 @@
 
       <div id="modal-form-container">
         <div class="mb-6">
-          <span class="inline-block text-xs font-bold uppercase tracking-wider text-brand-emerald mb-1">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-700 mb-1">
             Executive Readiness Review
           </span>
           <h3 id="modal-title" class="text-2xl font-bold text-slate-900">
@@ -36,8 +36,8 @@
           <input type="hidden" id="lead-readiness-score" name="readiness_score" value="" />
           <input type="hidden" id="lead-priority-gaps" name="priority_gaps" value="" />
           <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
-          <div id="readiness-context-banner" class="hidden items-center gap-2 px-3 py-2 rounded-xl bg-blue-50 border border-blue-200 text-xs text-brand-slate font-medium">
-            <i data-lucide="clipboard-check" class="w-4 h-4 text-brand-slate shrink-0"></i>
+          <div id="readiness-context-banner" class="hidden items-center gap-2 px-3 py-2 rounded-xl bg-blue-50 border border-blue-200 text-xs text-[#0f4c81] font-medium">
+            <i data-lucide="clipboard-check" class="w-4 h-4 text-[#0f4c81] shrink-0"></i>
             <span id="readiness-context-text"></span>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -49,7 +49,7 @@
                 type="text"
                 required
                 placeholder="Jordan Taylor"
-                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-emerald focus:bg-white"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-emerald-700 focus:bg-white"
               />
             </div>
             <div>
@@ -60,7 +60,7 @@
                 type="text"
                 required
                 placeholder="Acme Logistics LLC"
-                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-emerald focus:bg-white"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-emerald-700 focus:bg-white"
               />
             </div>
           </div>
@@ -74,7 +74,7 @@
                 type="email"
                 required
                 placeholder="jordan@company.com"
-                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-emerald focus:bg-white"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-emerald-700 focus:bg-white"
               />
             </div>
             <div>
@@ -87,7 +87,7 @@
                 max="500"
                 required
                 value="23"
-                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-emerald focus:bg-white"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-emerald-700 focus:bg-white"
               />
             </div>
           </div>
@@ -98,7 +98,7 @@
               <select
                 id="lead-platform"
                 name="platform"
-                class="w-full h-[42px] px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-brand-emerald focus:bg-white"
+                class="w-full h-[42px] px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-emerald-700 focus:bg-white"
               >
                 <option value="Microsoft 365" selected>Microsoft 365</option>
                 <option value="Google Workspace">Google Workspace</option>
@@ -110,7 +110,7 @@
               <select
                 id="lead-tier"
                 name="tier"
-                class="w-full h-[42px] px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-brand-emerald focus:bg-white"
+                class="w-full h-[42px] px-3 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 focus:outline-none focus:border-emerald-700 focus:bg-white"
               >
                 <optgroup label="Microsoft 365">
                   <option value="Core Shield (10–15 Users)">Core Shield — $1,500/mo (10–15u)</option>
@@ -135,7 +135,7 @@
               name="notes"
               rows="3"
               placeholder="e.g., Cyber-insurance renewal coming up next quarter, currently working with a local MSP..."
-              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-brand-emerald focus:bg-white resize-none"
+              class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:border-emerald-700 focus:bg-white resize-none"
             ></textarea>
           </div>
 
@@ -148,7 +148,7 @@
           <button
             id="submit-btn"
             type="submit"
-            class="w-full py-3.5 px-4 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-bold text-sm shadow-sm transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
+            class="w-full py-3.5 px-4 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-sm transition-colors cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed"
           >
             Submit Readiness Review Request
           </button>
@@ -157,7 +157,7 @@
 
       <div id="modal-success-container" class="hidden text-center py-6">
         <div class="w-14 h-14 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center mx-auto mb-4">
-          <i data-lucide="check-circle-2" class="w-8 h-8 text-brand-emerald"></i>
+          <i data-lucide="check-circle-2" class="w-8 h-8 text-emerald-700"></i>
         </div>
         <h3 class="text-2xl font-bold text-slate-900 mb-2">Request Received</h3>
         <p id="confirmation-summary" class="text-sm text-slate-600 leading-relaxed mb-6">
