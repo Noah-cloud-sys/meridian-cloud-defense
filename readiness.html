@@ -23,7 +23,7 @@
 </head>
 <body class="bg-[#f8fafc] text-slate-900 font-sans antialiased selection:bg-emerald-100 selection:text-emerald-900 overflow-x-hidden min-h-screen flex flex-col">
 
-  <header class="sticky top-0 z-40 border-b border-[#1e2f4a] bg-navy-900/95 backdrop-blur-md">
+  <header class="sticky top-0 z-40 border-b border-[#1e2f4a] bg-[#0b1526]/95 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between py-3.5">
         <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
@@ -45,23 +45,23 @@
         </nav>
 
         <div class="flex items-center gap-3">
-          <button type="button" onclick="openModal()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-semibold text-sm shadow-sm transition-all cursor-pointer whitespace-nowrap">
+          <button type="button" onclick="openModal()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm shadow-sm transition-all cursor-pointer whitespace-nowrap">
             <span>Book a Readiness Review</span>
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </button>
-          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" class="lg:hidden p-2.5 rounded-xl border border-slate-700 bg-navy-800 text-slate-300 hover:text-white transition-colors">
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" class="lg:hidden p-2.5 rounded-xl border border-slate-700 bg-[#13223a] text-slate-300 hover:text-white transition-colors">
             <i data-lucide="menu" class="w-5 h-5"></i>
           </button>
         </div>
       </div>
 
       <div id="mobile-menu" class="hidden lg:hidden pb-4 pt-2 border-t border-[#1e2f4a] space-y-2">
-        <a href="microsoft-365.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Microsoft 365</a>
-        <a href="google-workspace.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Google Workspace</a>
-        <a href="readiness.html" aria-current="page" class="block px-3 py-2.5 rounded-lg text-sm font-semibold bg-navy-800 text-emerald-300">Readiness Check</a>
-        <a href="pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">Pricing</a>
-        <a href="faq.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-navy-800 hover:text-white">FAQ</a>
-        <button type="button" onclick="openModal()" class="w-full mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-semibold text-sm transition-colors">
+        <a href="microsoft-365.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-[#13223a] hover:text-white">Microsoft 365</a>
+        <a href="google-workspace.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-[#13223a] hover:text-white">Google Workspace</a>
+        <a href="readiness.html" aria-current="page" class="block px-3 py-2.5 rounded-lg text-sm font-semibold bg-[#13223a] text-emerald-300">Readiness Check</a>
+        <a href="pricing.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-[#13223a] hover:text-white">Pricing</a>
+        <a href="faq.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 hover:bg-[#13223a] hover:text-white">FAQ</a>
+        <button type="button" onclick="openModal()" class="w-full mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-semibold text-sm transition-colors">
           <span>Book a Readiness Review</span>
           <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </button>
@@ -71,7 +71,7 @@
 
   <main class="flex-1">
     <!-- Deep Navy Header Band -->
-    <section class="bg-navy-900 text-white py-12 sm:py-16">
+    <section class="bg-[#0b1526] text-white py-12 sm:py-16">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
           <p class="text-xs font-bold uppercase tracking-widest text-emerald-300 mb-3">Interactive Estimator</p>
@@ -83,7 +83,7 @@
           </p>
 
           <div class="inline-flex p-1 rounded-xl bg-white/10 border border-white/15 gap-1" role="tablist" aria-label="Select cloud platform">
-            <button type="button" id="tab-m365" role="tab" aria-selected="true" onclick="setPlatform('m365')" class="platform-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-brand-emerald text-white shadow cursor-pointer">
+            <button type="button" id="tab-m365" role="tab" aria-selected="true" onclick="setPlatform('m365')" class="platform-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all bg-emerald-700 text-white shadow cursor-pointer">
               Microsoft 365
             </button>
             <button type="button" id="tab-gws" role="tab" aria-selected="false" onclick="setPlatform('gws')" class="platform-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all text-slate-200 hover:text-white cursor-pointer">
@@ -126,7 +126,7 @@
                     <span class="posture-desc block text-xs text-slate-600 mt-0.5">Number matching / FIDO2 / Authenticator enforced for all users (no SMS-only fallback).</span>
                   </div>
                   <input type="checkbox" class="posture-checkbox sr-only peer" data-gap="Enforce phishing-resistant MFA across all user and admin accounts." checked />
-                  <div class="relative w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:shadow after:transition-all peer-checked:bg-brand-emerald shrink-0"></div>
+                  <div class="relative w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:shadow after:transition-all peer-checked:bg-emerald-700 shrink-0"></div>
                 </label>
 
                 <label class="flex items-center justify-between gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-slate-300 cursor-pointer transition-colors">
@@ -135,7 +135,7 @@
                     <span class="posture-desc block text-xs text-slate-600 mt-0.5">IMAP, POP3, and SMTP AUTH disabled via Conditional Access to stop MFA bypass.</span>
                   </div>
                   <input type="checkbox" class="posture-checkbox sr-only peer" data-gap="Block legacy authentication protocols (IMAP/POP/SMTP) to prevent MFA bypass." />
-                  <div class="relative w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:shadow after:transition-all peer-checked:bg-brand-emerald shrink-0"></div>
+                  <div class="relative w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:shadow after:transition-all peer-checked:bg-emerald-700 shrink-0"></div>
                 </label>
 
                 <label class="flex items-center justify-between gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-slate-300 cursor-pointer transition-colors">
@@ -144,7 +144,7 @@
                     <span class="posture-desc block text-xs text-slate-600 mt-0.5">Purview audit logs enabled and retained for forensic investigation &amp; breach response.</span>
                   </div>
                   <input type="checkbox" class="posture-checkbox sr-only peer" data-gap="Enable and monitor Unified Audit Logging for incident investigation and underwriter evidence." checked />
-                  <div class="relative w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:shadow after:transition-all peer-checked:bg-brand-emerald shrink-0"></div>
+                  <div class="relative w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:shadow after:transition-all peer-checked:bg-emerald-700 shrink-0"></div>
                 </label>
 
                 <label class="flex items-center justify-between gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-slate-300 cursor-pointer transition-colors">
@@ -153,7 +153,7 @@
                     <span class="posture-desc block text-xs text-slate-600 mt-0.5">Dedicated cloud-only Global Admin accounts with no daily email/web browsing.</span>
                   </div>
                   <input type="checkbox" class="posture-checkbox sr-only peer" data-gap="Separate Global Admin privileges from daily-use accounts and configure break-glass access." />
-                  <div class="relative w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:shadow after:transition-all peer-checked:bg-brand-emerald shrink-0"></div>
+                  <div class="relative w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:shadow after:transition-all peer-checked:bg-emerald-700 shrink-0"></div>
                 </label>
 
                 <label class="flex items-center justify-between gap-4 p-4 rounded-xl bg-slate-50 border border-slate-200 hover:border-slate-300 cursor-pointer transition-colors">
@@ -162,7 +162,7 @@
                     <span class="posture-desc block text-xs text-slate-600 mt-0.5">DMARC enforcement, external sender tagging, and auto-forwarding restrictions active.</span>
                   </div>
                   <input type="checkbox" class="posture-checkbox sr-only peer" data-gap="Deploy DMARC enforcement, block external auto-forwarding, and add BEC/wire-fraud controls." />
-                  <div class="relative w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:shadow after:transition-all peer-checked:bg-brand-emerald shrink-0"></div>
+                  <div class="relative w-11 h-6 bg-slate-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:shadow after:transition-all peer-checked:bg-emerald-700 shrink-0"></div>
                 </label>
               </div>
             </div>
@@ -190,7 +190,7 @@
                 <ul id="gaps-list" class="space-y-2 text-xs text-slate-700"></ul>
               </div>
 
-              <div class="p-5 rounded-xl bg-navy-900 text-white">
+              <div class="p-5 rounded-xl bg-[#0b1526] text-white">
                 <div class="flex items-center justify-between mb-1">
                   <span class="text-xs font-semibold uppercase tracking-wider text-emerald-300">Matched Subscription Tier</span>
                   <span class="text-xs font-medium text-slate-300">$0 Setup Fee</span>
@@ -203,7 +203,7 @@
                   </div>
                 </div>
                 <p id="matched-tier-desc" class="text-xs text-slate-300 mb-4"></p>
-                <button type="button" onclick="openModalWithReadiness()" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-emerald hover:bg-brand-emerald-dark text-white font-bold text-sm transition-colors cursor-pointer">
+                <button type="button" onclick="openModalWithReadiness()" class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm transition-colors cursor-pointer">
                   <span>Send My Gap Report &amp; Book Review</span>
                   <i data-lucide="arrow-right" class="w-4 h-4"></i>
                 </button>
@@ -217,7 +217,7 @@
     </section>
   </main>
 
-  <footer class="border-t border-[#1e2f4a] bg-navy-900 py-10">
+  <footer class="border-t border-[#1e2f4a] bg-[#0b1526] py-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <a href="index.html" class="flex items-center gap-2.5">
         <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
@@ -297,8 +297,8 @@
 
       tabM365.setAttribute('aria-selected', platform === 'm365' ? 'true' : 'false');
       tabGws.setAttribute('aria-selected', platform === 'gws' ? 'true' : 'false');
-      tabM365.className = 'platform-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer ' + (platform === 'm365' ? 'bg-brand-emerald text-white shadow' : 'text-slate-200 hover:text-white');
-      tabGws.className = 'platform-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer ' + (platform === 'gws' ? 'bg-brand-slate text-white shadow' : 'text-slate-200 hover:text-white');
+      tabM365.className = 'platform-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer ' + (platform === 'm365' ? 'bg-emerald-700 text-white shadow' : 'text-slate-200 hover:text-white');
+      tabGws.className = 'platform-tab px-4 py-2 rounded-lg text-sm font-semibold transition-all cursor-pointer ' + (platform === 'gws' ? 'bg-[#0f4c81] text-white shadow' : 'text-slate-200 hover:text-white');
 
       seatPlatformLabel.textContent = cfg.usersLabel;
       compareLink.href = `pricing.html?platform=${platform}`;
@@ -341,7 +341,7 @@
         readinessBadgeEl.className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-amber-50 text-amber-800 border border-amber-200';
         readinessBadgeEl.textContent = 'Partial Readiness';
       } else {
-        readinessBarEl.className = 'h-full bg-brand-emerald rounded-full transition-all duration-300';
+        readinessBarEl.className = 'h-full bg-emerald-700 rounded-full transition-all duration-300';
         readinessBadgeEl.className = 'px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200';
         readinessBadgeEl.textContent = 'Underwriter-Ready';
       }
